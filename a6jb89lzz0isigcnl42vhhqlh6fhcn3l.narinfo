@@ -1,0 +1,10 @@
+StorePath: /nix/store/a6jb89lzz0isigcnl42vhhqlh6fhcn3l-korri-display-power-idle
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1d7mxbwc6nhcycdwpmra28p21l6k933gk1ajy0f4acg7wml32fws.nar.zst
+Compression: zstd
+FileHash: sha256:1d7mxbwc6nhcycdwpmra28p21l6k933gk1ajy0f4acg7wml32fws
+FileSize: 459
+NarHash: sha256:02a695cvwdvq7pi8ib445av72nj9gzlchmhbyz6n081f1axfl91s
+NarSize: 632
+References: fgshiz9w26917l7530sfjmgfr2cnrwin-jq-1.8.2-bin idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 xrpn2mzijwrl6rvi8h1rg73c3dr8i4d0-curl-8.22.0-bin
+Deriver: 8jlr4zwfh2jn5i0fs56fpc1ypcinswdj-korri-display-power-idle.drv
+Sig: korri-cache-ci-1:x83gQPKvWymg52iswyOa9Grrl8mAgIu7t3dZtmwI/HPecJCBObioq5KYkaB2ns1ERvS3BckTmC6khP1qgoB5DA==

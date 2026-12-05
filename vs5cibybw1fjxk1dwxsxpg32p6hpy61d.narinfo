@@ -1,0 +1,10 @@
+StorePath: /nix/store/vs5cibybw1fjxk1dwxsxpg32p6hpy61d-99-korri-game-pulse.conf
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1623n7zs2cn1x6a33p0pmay9naf5nn4pidbmpl8s06jpnj163p52.nar.zst
+Compression: zstd
+FileHash: sha256:1623n7zs2cn1x6a33p0pmay9naf5nn4pidbmpl8s06jpnj163p52
+FileSize: 320
+NarHash: sha256:1phc913v0fyrdrbg0iglpinbaldilz92xc7w6x4slx7jyh24jy80
+NarSize: 704
+References: lm48i0610bi7jqfv6vmbqq51dmxj3mvp-alsa-plugins-1.2.12
+Deriver: rk9zd5waji3r2l3bgdmjaf8x625cwrdw-99-korri-game-pulse.conf.drv
+Sig: korri-cache-ci-1:Y0XCUHZyZbnHr0fF9rf938nudDETon5ywua+InpYV20e7qGERsF30vfXsTm5Uj9Gg8jMKchtPsHpn1WbIJvFDA==

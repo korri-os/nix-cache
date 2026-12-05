@@ -1,0 +1,10 @@
+StorePath: /nix/store/ia4m1c80b2p9pfrvq3y925z3s2pgw6kg-korri-shell-surfaces
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/14jqqw7f5x78bpwl1d4zwznrvjdrfiqnki7zrvdn033sd25nd1sj.nar.zst
+Compression: zstd
+FileHash: sha256:14jqqw7f5x78bpwl1d4zwznrvjdrfiqnki7zrvdn033sd25nd1sj
+FileSize: 14609699
+NarHash: sha256:1rqzkbv1ly8rqrxps3df21fz8vasq2nnwrzpm2235cifmm90nbqx
+NarSize: 25086400
+References: ia4m1c80b2p9pfrvq3y925z3s2pgw6kg-korri-shell-surfaces
+Deriver: p9d5hmi6mqc46m2clzs4m5bn05rry21v-korri-shell-surfaces.drv
+Sig: korri-cache-ci-1:IQhO7VL0zFgCSj2E2MeEqBI8dwv3yhBjcpjZZqo7l4GbBDM9hK0+k9fT/g9MYeQqlUu91F6yfFklPVx3C6JHCg==

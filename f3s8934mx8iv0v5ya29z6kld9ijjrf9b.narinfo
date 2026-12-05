@@ -1,0 +1,10 @@
+StorePath: /nix/store/f3s8934mx8iv0v5ya29z6kld9ijjrf9b-korri-udev-coldplug-modules
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1zingxb4r0iqslpp5by91a6xiai20vc20qhhmw1czfcly7w1jzq6.nar.zst
+Compression: zstd
+FileHash: sha256:1zingxb4r0iqslpp5by91a6xiai20vc20qhhmw1czfcly7w1jzq6
+FileSize: 114
+NarHash: sha256:1vc4p9j9v74v1hzaxgmdnynynj4597w0jix44k60w6fnwd67pgfb
+NarSize: 144
+References: 
+Deriver: aaz39ri1qkygb7qgffnrnax5hp77mbil-korri-udev-coldplug-modules.drv
+Sig: korri-cache-ci-1:pA14TvPUrC87NmM3IDcP4x6gKIMG9Hmkoh4t72XhHrk9Hg2+eRJFak5iKi3PygHFpMClf72W1/6coeQpfW5eBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/f92dnzjfppmznw4d9cy30wbqzvkb04pl-unit-korrid-identity.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/12zqza8v4p5kkn7fl0wdrljn4sl3idnlh0yfrifp19h54lzmz0id.nar.zst
+Compression: zstd
+FileHash: sha256:12zqza8v4p5kkn7fl0wdrljn4sl3idnlh0yfrifp19h54lzmz0id
+FileSize: 1100
+NarHash: sha256:149j86nb5n3s8rv60dh1v5figczs5ivz5maz5i9pk67xr4l1m9nn
+NarSize: 2304
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c k8as1kdn16q5w6zq6z3vih70qby9l40i-glibc-locales-2.42-84 ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: vp4cxgff8y8g3nlkzwl0gv57d3rq8wdx-unit-korrid-identity.service.drv
+Sig: korri-cache-ci-1:5meAedxBkrUxGk7s/Btd76roGXDiNGWBAvc/gnkrHQdZ93+mLqUNq0W1wx+6pXhwy54Z14zP/Vat4X8n0D+fAw==

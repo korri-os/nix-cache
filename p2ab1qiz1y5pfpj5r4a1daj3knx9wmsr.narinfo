@@ -1,0 +1,10 @@
+StorePath: /nix/store/p2ab1qiz1y5pfpj5r4a1daj3knx9wmsr-korri-display-power-wake
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1gwv3n9i2nmxiz26diwa2s96xycq95rsfwhn64b4xbqjhaxzy7g1.nar.zst
+Compression: zstd
+FileHash: sha256:1gwv3n9i2nmxiz26diwa2s96xycq95rsfwhn64b4xbqjhaxzy7g1
+FileSize: 459
+NarHash: sha256:0ajc81mi6kh2wdq55ygrkixb58x0wkiglwq1vw7mqgm035q3g9k4
+NarSize: 632
+References: fgshiz9w26917l7530sfjmgfr2cnrwin-jq-1.8.2-bin idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 xrpn2mzijwrl6rvi8h1rg73c3dr8i4d0-curl-8.22.0-bin
+Deriver: f3dl8mnf0cczdyrcsh5xbd6if413nwrb-korri-display-power-wake.drv
+Sig: korri-cache-ci-1:DfaHwlr+yLMmc6JfVqjFwtulIqBMi2BMdzCDzzThw89NZuMbYR2UjOEjvUSDJqoYHzgqscNbZXc6osA2s54yCQ==

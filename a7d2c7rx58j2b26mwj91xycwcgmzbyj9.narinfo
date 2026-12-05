@@ -1,0 +1,10 @@
+StorePath: /nix/store/a7d2c7rx58j2b26mwj91xycwcgmzbyj9-korri-local-signer-device-credential
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/06rivq47p61f9myspp3qp7xklvdjb0r7al7aiqn67hw1jfwpfh9l.nar.zst
+Compression: zstd
+FileHash: sha256:06rivq47p61f9myspp3qp7xklvdjb0r7al7aiqn67hw1jfwpfh9l
+FileSize: 657
+NarHash: sha256:09p1w203hx3z2fbinjkriy9s222xkkj07afnpy7zlyfarrfl1v3p
+NarSize: 1416
+References: fgshiz9w26917l7530sfjmgfr2cnrwin-jq-1.8.2-bin idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11
+Deriver: vd044q1xfiwafvvykcj349j6qv1lm7sr-korri-local-signer-device-credential.drv
+Sig: korri-cache-ci-1:80fgkGQNuyMVXxGujPXZUl7eAGGnurOlmf5iaxpWS7WzvBYKaIucPNBDmUW7g4EaC/ozsH6uYooS7KGQg18ADg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/rl3fq8xzcja486q5r5h8s3y9712cfp9q-korri-game-audio
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0vdahhp21pbckhl35h1n3gs7vg13v3b57w6dzqinfc6p7k2lrx4s.nar.zst
+Compression: zstd
+FileHash: sha256:0vdahhp21pbckhl35h1n3gs7vg13v3b57w6dzqinfc6p7k2lrx4s
+FileSize: 1823
+NarHash: sha256:0adnpyb388wsvxv49zphij13hhs2gnpsbyjhhlg5zxlp9pplvpxp
+NarSize: 3752
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 28vw0hrk1bjcy2q2anyyj7jbqkzrp05b-game-audio.conf 74nwha75zb6m4ks3g9ahkwj0jjxjqxwa-pipewire-1.6.8 cc9ybj8h0b8aj85j6m8lh4nj24l1w4dq-gawk-5.4.1 idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 vi2rhkz6fa29a77hmyn7skc9wra3mhqk-pulseaudio-17.0
+Deriver: krc536magbh23sm57a0v96rp6n8hxx8k-korri-game-audio.drv
+Sig: korri-cache-ci-1:uQUzcVlyhzp82BM1DFKcuUKX6rhNj/oMivJrilvk6Owpr438EtU0zh8hYI6w7Q6oiS+19rTKZgNBZrlZ41U8BQ==

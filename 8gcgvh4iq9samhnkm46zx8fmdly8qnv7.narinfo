@@ -1,0 +1,11 @@
+StorePath: /nix/store/8gcgvh4iq9samhnkm46zx8fmdly8qnv7-korri-korri-sunshine-input-setup.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0rlagdm57p36lnnj7c3z23vzaky7kh56rrgdpnks9i42vayxsn6c.nar.zst
+Compression: zstd
+FileHash: sha256:0rlagdm57p36lnnj7c3z23vzaky7kh56rrgdpnks9i42vayxsn6c
+FileSize: 688
+NarHash: sha256:1650vjs63rwqd4qj9c3235xzd3fllabvkfwfm23c926h9vp10mii
+NarSize: 1800
+References: im2r56556pb4rzp8fqzbz8is70ric8qs-korri-sunshine-input-seat-setup m2ar7c5ylhgg8vp7dfdx9bhjfvki5xdg-coreutils-9.12
+Deriver: bi9m3lgzqr0kz1lnlvq5r7w92qcj726j-korri-korri-sunshine-input-setup.service.drv
+Sig: korri-cache-ci-1:BVow56qGgu/4LeKMjSVyaikEaZW6UpcqlTTncdoULRLILCQEZjEvz47WPORKKshQpZYAOwfeRmoSLfwkZVzSCg==
+Sig: korri-plugins-1:yexpZQMPgYv7vibCbRs8do5NiXu2iEcdnsAJjZQqbSW33VVYnERRO2YKRyMH4DLLl0roTv2qfka2NH0zS8ZBCA==

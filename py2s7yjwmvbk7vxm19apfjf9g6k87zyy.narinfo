@@ -1,0 +1,10 @@
+StorePath: /nix/store/py2s7yjwmvbk7vxm19apfjf9g6k87zyy-korri-display-idle-timeout
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0986nxa38dz0l2msy2ds7ca85r7s7daafx5ma6p7kb9d2pldzw16.nar.zst
+Compression: zstd
+FileHash: sha256:0986nxa38dz0l2msy2ds7ca85r7s7daafx5ma6p7kb9d2pldzw16
+FileSize: 410
+NarHash: sha256:14jv8kb4mrfh0zcczvkzqjndlkixr59nlhq038hx7sgb92knhqb2
+NarSize: 576
+References: 8b4bglwrxmmdbrgqhxhcy64f4zf2l6w5-sway-unwrapped-1.12 a6jb89lzz0isigcnl42vhhqlh6fhcn3l-korri-display-power-idle idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15
+Deriver: cnzwzg124ilyvn7qiyb77rxcahw737jb-korri-display-idle-timeout.drv
+Sig: korri-cache-ci-1:vvLvIgtXlvp/d+02zw8JdNrnjbATeNvkePBMdq69F/KkFCwXf9E+w4+inUIsc1Xz627l96mzqfbO4oLy4dQnDQ==

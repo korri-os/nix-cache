@@ -1,0 +1,11 @@
+StorePath: /nix/store/8lzdkswlbhck0hrp5vdw4syy465rpd7x-korri-plugin
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1z9m5jn2alxk1dznfhvifg7hbc9n5jbg1yp6i1k4nwb1nfwwspim.nar.zst
+Compression: zstd
+FileHash: sha256:1z9m5jn2alxk1dznfhvifg7hbc9n5jbg1yp6i1k4nwb1nfwwspim
+FileSize: 751
+NarHash: sha256:0xzp82dj1xi9db1vnb7k2sldl049l01hrcn8p4yhyq2akfc5v6b0
+NarSize: 1768
+References: 34mgm61v2y1gpfz8hn4iswz5ki2k5vwv-korri-tailscale-account-0.1.0 8cy6ll8fsx7ykn8jqv1phw4f3lcgjwv1-tailscale-1.104.1 yvl9fawhxsaivd0ccnb4233mcy1gbkl3-unit-tailscaled.service
+Deriver: 62q6vjq54zxnmmnfwjdx1dcvnbn118dk-korri-plugin.drv
+Sig: korri-cache-ci-1:b27okNBh/2qnI/QTnWnG/sGJBja8QwmYiecXkIS4tt5HXCLF7iDD0834l/DldfvFHh2jRDsklY/CVoqDXvipAA==
+Sig: korri-plugins-1:ceQjDgZo5qjh8L9konCTmBBE3qwk92TfAz5lG5d65hLm7BUbIEWO7LmNVfExJdbejP2qr5JbBxGqZLk0wthRCg==

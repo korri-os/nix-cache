@@ -1,0 +1,10 @@
+StorePath: /nix/store/9zj6rffi0lch2yndl3dqfak47kxya3vg-X-Reload-Triggers-polkit
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0zmdmqdxaf4hzisdcw03b4clpzgnvwqmqwf9xihii5fcady543ba.nar.zst
+Compression: zstd
+FileHash: sha256:0zmdmqdxaf4hzisdcw03b4clpzgnvwqmqwf9xihii5fcady543ba
+FileSize: 153
+NarHash: sha256:099vaavmkxs8llhivzvsay6d2s7q0nzairp79i86zx00yvl94yj8
+NarSize: 192
+References: yplkxqd9apc67bkfqqylxfxbn0h08l5k-etc-polkit-1-rules.d-10-nixos.rules
+Deriver: 71yfwly5bvkphjc88gqj9vcaf5rjrzwx-X-Reload-Triggers-polkit.drv
+Sig: korri-cache-ci-1:mhl6qYRkk9q4kfkKUTNw0RzhPPLGJOPR37sH3W6Thw4FNM4zZ5NCTo7JsEgFzcMmYR3ouLetSw9rarupy2WSBg==

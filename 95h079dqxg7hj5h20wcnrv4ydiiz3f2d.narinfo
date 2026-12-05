@@ -1,0 +1,11 @@
+StorePath: /nix/store/95h079dqxg7hj5h20wcnrv4ydiiz3f2d-retroarch-source-checked-settings-1.22.2
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1qhwdbrykx8q37f729cs0gg35wl6y5brvx3gavi63pb43dbbm43y.nar.zst
+Compression: zstd
+FileHash: sha256:1qhwdbrykx8q37f729cs0gg35wl6y5brvx3gavi63pb43dbbm43y
+FileSize: 1990
+NarHash: sha256:1vap7zkgd555ha0jv57bgdgrghvd0d2s7467nsl69wl6nh0bpb05
+NarSize: 9752
+References: 0jn7zjq62zb2r6nql2vhnaf321mi5qgw-retroarch-bare-1.22.2
+Deriver: v1kzyhzr9rp6cfcfkjwx1rgyhhwz68rj-retroarch-source-checked-settings-1.22.2.drv
+Sig: korri-cache-ci-1:1c62vCPzEFUEapbdjowD3bY65x/46NVscvV3yvALMxrJCkWmhxEs90hrjXE+GTGuvArBO0sMsOzVecLQedrHAA==
+Sig: korri-plugins-1:MYa8h08koNB7ShwXO9V4iTnKXOXvoShSvQOnIa1vF69JZpIFYnr1YVpGfUSfYUHjcSSwFcGEw/rbZvmtDAwrAQ==

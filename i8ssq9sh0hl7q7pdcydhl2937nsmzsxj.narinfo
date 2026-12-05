@@ -1,0 +1,10 @@
+StorePath: /nix/store/i8ssq9sh0hl7q7pdcydhl2937nsmzsxj-korri-resolve-drm-device
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1dzrjh913nznbn6rad4scissxfn19y05s9hhb91kkcpl081a2jmm.nar.zst
+Compression: zstd
+FileHash: sha256:1dzrjh913nznbn6rad4scissxfn19y05s9hhb91kkcpl081a2jmm
+FileSize: 822
+NarHash: sha256:0mdk7r83x1cp7l6k0q688v5igxr9g3dbh5v84c7j8wrxf3vikd83
+NarSize: 1760
+References: gwh8k3z08hx2dpcv7875yk8z38xb98wf-sway-1.12 idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11
+Deriver: 628h20iskvm8fz7pq3bsca80s7wfl6zf-korri-resolve-drm-device.drv
+Sig: korri-cache-ci-1:x4m8PKKw+I1bD4cagjj7E7+3ej83+rjHbJVmaVm3srCV9KmtEG1jnXBpsqbCjNdauOSoVW5xK0t9HlUdSamzAw==

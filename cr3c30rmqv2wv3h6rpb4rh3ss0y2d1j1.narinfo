@@ -1,0 +1,10 @@
+StorePath: /nix/store/cr3c30rmqv2wv3h6rpb4rh3ss0y2d1j1-korri-virtual-target-acl
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1pgg8wx03q81pyjy3dd6hhvqwcxv2nh6g9caj58rfky7s947q2v4.nar.zst
+Compression: zstd
+FileHash: sha256:1pgg8wx03q81pyjy3dd6hhvqwcxv2nh6g9caj58rfky7s947q2v4
+FileSize: 412
+NarHash: sha256:0qhn1khc0xhqlfh1gvanhg5mzwy3a46frzv0wijj37i12xikzn27
+NarSize: 872
+References: idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 j0d86inmdqwknihdd7vi7dzbqhc6cq15-acl-2.4.0-bin ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0
+Deriver: sr0xn0cl92gc5l7pjlwxwg09xr3dvny9-korri-virtual-target-acl.drv
+Sig: korri-cache-ci-1:izixHBad6jj9/cA6UN8EsRVMMNtOxkDs2qpzAzVpqNjHMLSapx6fBM7Wz9ca994mXmZ4agLLKjmY8EA79lieAA==

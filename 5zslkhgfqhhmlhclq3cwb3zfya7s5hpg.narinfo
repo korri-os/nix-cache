@@ -1,0 +1,10 @@
+StorePath: /nix/store/5zslkhgfqhhmlhclq3cwb3zfya7s5hpg-unit-polkit.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0zgm7j9h8n2glyngam2m1cwx32r0r8li577mwy6d4bgac10hq8j8.nar.zst
+Compression: zstd
+FileHash: sha256:0zgm7j9h8n2glyngam2m1cwx32r0r8li577mwy6d4bgac10hq8j8
+FileSize: 687
+NarHash: sha256:0iwzq1az0xhpks50kk3cjnj7hmd13px9p0z2n7rrzlmdr3cv80gg
+NarSize: 1472
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 3x6wrfli33ng9lgb1gg99kx7lxl2dx98-X-Restart-Triggers-polkit 9zj6rffi0lch2yndl3dqfak47kxya3vg-X-Reload-Triggers-polkit dr9dflpjm2jq4gyhvqw4l0p4v85f4ksw-polkit-127 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c k8as1kdn16q5w6zq6z3vih70qby9l40i-glibc-locales-2.42-84 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: rqgvbmjw6d6i1xipp2hrzc3d91ic9bwz-unit-polkit.service.drv
+Sig: korri-cache-ci-1:rYuUc9NsSKPyGyM7T2YJjHd3Ot0w2POMCOpjTKhRTaV39OcmvW1MItKhZgXPcdqeCFdieWEf/smOxt93w51JAg==

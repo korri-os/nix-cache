@@ -1,0 +1,10 @@
+StorePath: /nix/store/03w80q922mc7c06zsps546hlgbg0j4s2-korri-sway.conf
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0pxcb3804j9nv2704ckzs71wsw2nhcphkjhhm5p075ngcs3w6m8p.nar.zst
+Compression: zstd
+FileHash: sha256:0pxcb3804j9nv2704ckzs71wsw2nhcphkjhhm5p075ngcs3w6m8p
+FileSize: 371
+NarHash: sha256:0jrwikbkfzwzndfddbg6c0lkzywpd0h0bkx23qs8fn4hjgqrxpml
+NarSize: 568
+References: 
+Deriver: fkvak2376c1xzafmczc6njv5kdwj6cia-korri-sway.conf.drv
+Sig: korri-cache-ci-1:h3V9keHVzgGcZjpJE28V/jqGOBshHWUPE5cLFBvkWii5fZyt/1A/BSMgsrPPPAP5uTKfvSJczzw6USRibDM1Dw==

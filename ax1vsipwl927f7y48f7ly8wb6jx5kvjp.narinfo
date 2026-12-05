@@ -1,0 +1,10 @@
+StorePath: /nix/store/ax1vsipwl927f7y48f7ly8wb6jx5kvjp-korri-game-freezer.conf
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0ycv9xbam0y9rfacwkyyyy5x2l0x289zy64mlcj18c6wr1b5c6sp.nar.zst
+Compression: zstd
+FileHash: sha256:0ycv9xbam0y9rfacwkyyyy5x2l0x289zy64mlcj18c6wr1b5c6sp
+FileSize: 399
+NarHash: sha256:1bm40gnxri79cgfpdb8fcw6dbs61szw9xjwmzbr9jgc13ywqbq11
+NarSize: 1320
+References: 
+Deriver: 9r3p1lkv18nfsac2hzcsyk44njcf3n33-korri-game-freezer.conf.drv
+Sig: korri-cache-ci-1:b77LYWgqipbjsxuCZW1fDKvhtUAZnKO8va+9t+35ZMl5NEmDCLeuaYOGI2fyKYnWdkVq44hCsyFbuZRumfWuCQ==

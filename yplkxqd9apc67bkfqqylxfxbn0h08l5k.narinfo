@@ -1,0 +1,10 @@
+StorePath: /nix/store/yplkxqd9apc67bkfqqylxfxbn0h08l5k-etc-polkit-1-rules.d-10-nixos.rules
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0mcxjparya6653jggfw1l3a3n915hr49jwh0nrj69z2fb5i7z6ck.nar.zst
+Compression: zstd
+FileHash: sha256:0mcxjparya6653jggfw1l3a3n915hr49jwh0nrj69z2fb5i7z6ck
+FileSize: 1345
+NarHash: sha256:0iq4p8h7d4zsmyjz5v5fcm6vgilknnld9f69gfg286f9qccffnpa
+NarSize: 5944
+References: 
+Deriver: zgh0hwvbpfyhmx0gspaywlm8bq39spbm-etc-polkit-1-rules.d-10-nixos.rules.drv
+Sig: korri-cache-ci-1:uEc42Dl6cFOxXmvhfepB3UZgiEa3v+iJ7MfyHK/VORlb9LAM9Gci+lzY3nOzCcpQ/pkSQDGgzJllAq3xFQGmCA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/jk4p8rf7rjh4flcqrhpdbsn85ji8r2fl-users-groups.json
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1zd4763ixnq69pmypq61lz01jhiv6769jlccrd0iy46gfw89fm48.nar.zst
+Compression: zstd
+FileHash: sha256:1zd4763ixnq69pmypq61lz01jhiv6769jlccrd0iy46gfw89fm48
+FileSize: 1695
+NarHash: sha256:10gvk9s5gdhc5j4q63a5f74qsma23ys9np826mbmksmkny3vf718
+NarSize: 23200
+References: 
+Deriver: 7abdwznlfa660sfsbr6j13xgg7pvf50y-users-groups.json.drv
+Sig: korri-cache-ci-1:A5k4VEC/70DnRsLr/T/0Aw1paEku8cT8O/qyidOuqDlvn2jcbjBISroHA+c/bLvF5XZTE9eufCtgVlqiVpSGBQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/glx2bbnjgcgnzlf6g019nhjqccab8h9i-korri-shell-0.0.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/10igyalkg17imkvhp1dsjlqkdz1as4n29m91gdqraki6qq3j1a29.nar.zst
+Compression: zstd
+FileHash: sha256:10igyalkg17imkvhp1dsjlqkdz1as4n29m91gdqraki6qq3j1a29
+FileSize: 11388792
+NarHash: sha256:0azzzcr60w7d3lxc4lh2r63rlw3q6zkn3scjh7yxmj48sq14vaqx
+NarSize: 27400912
+References: 0m41lmhklbgy5nwwr8n2dns9h8dqsi2y-libglvnd-1.7.0 a9vrd8hyg9isgd80wmpi0y2a0v3sqk80-libxcb-1.17.0 b0ml5fzg1whfc2803dgpfyd4jrwk4fpg-wayland-1.26.0 c93rd8x6zq0q07bg2yfs6lf0c8vka8ks-libxkbcommon-1.13.2 j1n0wy76y4ks4xcz6j10z79sw82yscyl-fontconfig-2.18.3-lib k3cp6w7dk15zdmgn2adf87y5i2hhavnn-libx11-1.8.13 m54cs0m994hc3n9lax7sg98sgy729qsa-glibc-2.42-84 n65q2br81z7a9g3hcvskd2pvr8s6a7ms-gcc-15.3.0-lib n8pdz505vw8fx4mbs6indsjf9xqc69pb-libxcursor-1.2.3 rzdlqgdswhw01wizin73fnaaj7mxzmap-libxi-1.8.3 vh63gqmgi94xhqgpc27ndan2sbcq8m0p-libxrandr-1.5.5
+Deriver: sw5k8cfr4c8v6r5ipiip6vw2jk29b5xx-korri-shell-0.0.0.drv
+Sig: korri-cache-ci-1:MkE+MogDwXKHH8KyDLhV/x/Roaf34qixrJhygPRR0tYRzh8zbi9JEruE79MpMmo2l1zNPLiWe6lferqff0/LDA==

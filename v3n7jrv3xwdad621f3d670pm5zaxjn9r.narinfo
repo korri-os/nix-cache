@@ -1,0 +1,11 @@
+StorePath: /nix/store/v3n7jrv3xwdad621f3d670pm5zaxjn9r-korri-plugin-186b22949ee1eb207b16cd9f8a7eb5a734b04c911346fddafaaa176e9d680279-build-1b865cbd5461-no-moonlight-aarch64-linux.tar
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1ip81brr764wwc7a4lbygyxsqxpzkakbsj9cmwbp31ir1p02d2vi.nar.zst
+Compression: zstd
+FileHash: sha256:1ip81brr764wwc7a4lbygyxsqxpzkakbsj9cmwbp31ir1p02d2vi
+FileSize: 5396194
+NarHash: sha256:0y9lm83lklhn72gi6p20wd36ql8a5cpwms10xc05nfybxm8ay3z9
+NarSize: 5405296
+References: 
+Deriver: gngpxvy598mvcgf4w6hdhmnm1qayrvcn-korri-plugin-186b22949ee1eb207b16cd9f8a7eb5a734b04c911346fddafaaa176e9d680279-build-1b865cbd5461-no-moonlight-aarch64-linux.tar.drv
+Sig: korri-cache-ci-1:jcE2cFubdcCGeR3gP2S1OwfoPWuRW/0bouZwWUjU6E9Wu7iAPKFklXuiuEebgYrIGaPeTkm7qQA0URZPsB+oBA==
+CA: fixed:sha256:197n281nphqd9qw9ggaab6g3ys92a0b7v1hi3ilksqm30mz7679c

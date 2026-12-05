@@ -1,0 +1,11 @@
+StorePath: /nix/store/ijzj3n2bip2i17aazn2vmsphskw2wah0-korri-plugin
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/0l3xk8ggh288myqn8mq0bfm945d83rvifp3s98jfkvfi9ckdya2n.nar.zst
+Compression: zstd
+FileHash: sha256:0l3xk8ggh288myqn8mq0bfm945d83rvifp3s98jfkvfi9ckdya2n
+FileSize: 15898
+NarHash: sha256:02z68crpnsnddkmvhx1ggi26l81mbix53xb6jmzb57y7rgkkar0p
+NarSize: 57432
+References: 0jn7zjq62zb2r6nql2vhnaf321mi5qgw-retroarch-bare-1.22.2 7fmg8lgg5wv5msb0hlqbh5v54jqd6c4j-libretro-core-info-1.22.2 95h079dqxg7hj5h20wcnrv4ydiiz3f2d-retroarch-source-checked-settings-1.22.2 r2jfkg289bjbpylmdw1w3ajrm1l7qi6l-korri-inputplumber-retroarch-autoconfig-1.22.0 rvixf29c9xln6vc8fl7hqyl8dv86sacy-libretro-picodrive-0-unstable-2026-09-04
+Deriver: z0hfchb5snv5945lxdsxgc75ybgxpqlc-korri-plugin.drv
+Sig: korri-cache-ci-1:KDM3Rx6yHl69FB9E7IJSFfcMk79jqCtbWT450ex0LzP8R9RueklGD7+PJtHmP6w77Jl3+KJqLOihkx3N85WjDQ==
+Sig: korri-plugins-1:nMYQi58Q7rvsFMc71Cs/ok1wHYqNutUNUUWn6ernJpr5C17RCCIUs2nzAns1cMjC1cO5wtt4hHOzSNdPv5mRBw==

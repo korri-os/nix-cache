@@ -1,0 +1,10 @@
+StorePath: /nix/store/a33zi108j3rg4cccbhzlalpwga787y6c-korri-plugin-host-0.0.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/10blwz5c5mym0a1gm4rpdp2d2nslkg5ssjrnczrglmg0csws3jqb.nar.zst
+Compression: zstd
+FileHash: sha256:10blwz5c5mym0a1gm4rpdp2d2nslkg5ssjrnczrglmg0csws3jqb
+FileSize: 6726242
+NarHash: sha256:0c7ckwhfg127k7wc4v1fbqkhxyb93yvxq8xsqmiaf3i6hs8vdrxx
+NarSize: 18401520
+References: 2gl1g8549r89ah0n4r69bw4yga2wigcq-iptables-1.8.13 a33zi108j3rg4cccbhzlalpwga787y6c-korri-plugin-host-0.0.0 gnadg5slifq2r638xvz4pv6vrsdl9xkj-systemd-261.2 idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 lz2w1as1p0c2lajnvy2iif1i3vqh189a-nix-2.34.8 m54cs0m994hc3n9lax7sg98sgy729qsa-glibc-2.42-84 n65q2br81z7a9g3hcvskd2pvr8s6a7ms-gcc-15.3.0-lib xrpn2mzijwrl6rvi8h1rg73c3dr8i4d0-curl-8.22.0-bin
+Deriver: cbg0gi8w7shxz026528qgw5jg1ka7k5i-korri-plugin-host-0.0.0.drv
+Sig: korri-cache-ci-1:oJA9P1JmT60xMwB1Vk9turoPRhx7jN4F6cOZPk2qAtykI3R77Rt/sl9TiqLkFi2gwCmkkVTyUSTO9znqmevQCw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/28vw0hrk1bjcy2q2anyyj7jbqkzrp05b-game-audio.conf
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1k8nqa7q5kkzb9wf4l7nv9gfxskd0db5vc5pjx6vfh3cc1p8xxxw.nar.zst
+Compression: zstd
+FileHash: sha256:1k8nqa7q5kkzb9wf4l7nv9gfxskd0db5vc5pjx6vfh3cc1p8xxxw
+FileSize: 774
+NarHash: sha256:1r5cwdxip34nzzgdc64yl7vv0q7j1lswill297wzm82i5j4l4w7g
+NarSize: 1872
+References: 
+Sig: korri-cache-ci-1:OyC/TFFmv/VRzVlUMlXhGWsQbRm9DF41XeMvCGrITk//V47eY/VnGOOTdoSu3tJqdFCXFdgM7TIAvIhoHza2Dg==
+CA: fixed:r:sha256:1r5cwdxip34nzzgdc64yl7vv0q7j1lswill297wzm82i5j4l4w7g

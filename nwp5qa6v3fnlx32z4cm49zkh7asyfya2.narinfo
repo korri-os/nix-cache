@@ -1,0 +1,11 @@
+StorePath: /nix/store/nwp5qa6v3fnlx32z4cm49zkh7asyfya2-korri-plugin
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4476/1b7rwsyrh2qw0nkrqqb0y914f8bbv6p25ilrddvfkpb9ig8npwcd.nar.zst
+Compression: zstd
+FileHash: sha256:1b7rwsyrh2qw0nkrqqb0y914f8bbv6p25ilrddvfkpb9ig8npwcd
+FileSize: 6614
+NarHash: sha256:02lpz29knbld8lfrar0y5n6kg7yalsmnn9vzq19ghf6a7z1jjcjp
+NarSize: 20696
+References: 3kdnm3ncj0j62pn5ldwsahqk4almwnbp-gamescope-display-change z9y9jddlg8wsk7a6glyc857m8x57i31h-gamescope-3.16.31
+Deriver: mi4ahhgr1281iycglykipcyswrfkjb8k-korri-plugin.drv
+Sig: korri-cache-ci-1:nzhb3yiNnNZMLJJ4OsHGDx7QzTSXRxiRGLfquq2sN4m7lxieqtKnr4lXBUMtD3J76jmQM3aFi6uBPwxKCRzWBg==
+Sig: korri-plugins-1:1KBcnfiifxCYMLlMiGyUQQMYZiRMLYNe8npFdEyFC4lY3dQqNtsHvmloFErKXNwhx7YH9d38gSa3qHKgg0F0Bg==
