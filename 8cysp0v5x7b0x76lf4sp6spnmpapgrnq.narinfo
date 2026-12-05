@@ -1,0 +1,10 @@
+StorePath: /nix/store/8cysp0v5x7b0x76lf4sp6spnmpapgrnq-unit-linger-users.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/08arifqb6s17gcza5fwvws4jakrrhf1fi7qj5wsi31kdv9svshnr.nar.zst
+Compression: zstd
+FileHash: sha256:08arifqb6s17gcza5fwvws4jakrrhf1fi7qj5wsi31kdv9svshnr
+FileSize: 685
+NarHash: sha256:02jx1gx5vdxa0slrhnfny73f16drvx0rb576fmcizg97k8kd6kkz
+NarSize: 1472
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ir5ab6ig7qh18rpynhhfqqwbi4w9pa0l-unit-script-linger-users-start p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: m3z18rk3as23knss31093wpnjg64xcc3-unit-linger-users.service.drv
+Sig: korri-cache-ci-1:3xW/tGrZEV28hTpzcRDq7T0ghx94k1BxKxtHKcrQJJBUK08x3c31LiIMLAA4xCgOnoS6xDSGmbZK9Wj6hG8BBA==

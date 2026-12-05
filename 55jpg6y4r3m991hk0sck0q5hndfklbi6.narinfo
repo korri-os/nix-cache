@@ -1,0 +1,10 @@
+StorePath: /nix/store/55jpg6y4r3m991hk0sck0q5hndfklbi6-unit-systemd-logind.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0vlysybd8lvm8fwy03g8vdh6idymj495afalwcl5fj0g6wl1gbv3.nar.zst
+Compression: zstd
+FileHash: sha256:0vlysybd8lvm8fwy03g8vdh6idymj495afalwcl5fj0g6wl1gbv3
+FileSize: 553
+NarHash: sha256:01g3llzs94fl5svlsnhq8zhmdpxdwcpz2x6i1dp52kxbwhc6yvg4
+NarSize: 1200
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 34hpnwvqy7d7g9av89l1566ls37s2vl7-unit-systemd-logind.service.drv
+Sig: korri-cache-ci-1:+k2IbRJmaWEgfYvFhu2jmOhiGd164sPu7AbVqV7onlt3l/nse8P14AL2uIHNtWdlIJVKWxyhbGA5uvVEUyZNCw==

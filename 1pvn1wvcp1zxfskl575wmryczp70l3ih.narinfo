@@ -1,0 +1,10 @@
+StorePath: /nix/store/1pvn1wvcp1zxfskl575wmryczp70l3ih-unit-systemd-fsck-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/10ziai0s9fll1khb6hcklz7djgilv4k17b4m8g1h1qzp97vhxzwg.nar.zst
+Compression: zstd
+FileHash: sha256:10ziai0s9fll1khb6hcklz7djgilv4k17b4m8g1h1qzp97vhxzwg
+FileSize: 724
+NarHash: sha256:109x9ri32bvv320awg2scgc26yc2cmnymnm602r50d0dp9gjmdl2
+NarSize: 1864
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 50vnh2qyvpbaxa8pbgallwd3z3fzj60i-e2fsprogs-1.47.4-bin fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 gmm6aw909hljblsmdf8bjasgxq3pzidz-mtools-4.0.49 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ihhmjhipqz8cbgpxl4xda4jyclck9r76-dosfstools-4.2 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 qbxkcbbkharkrdfbhh0wwh2zf733pzzg-util-linux-2.42.3-bin x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: nzirq2a8w8v4dyxy9s9x48ai43n22bjs-unit-systemd-fsck-.service.drv
+Sig: korri-cache-ci-1:xdNjxN62kjrrAvyhGSYchk7ULY6eYt3P81vsbrhK0mi268DpUB1s0g7Vg+y5z1Oc88K9pCCWbklpyZ6PkvkDCQ==

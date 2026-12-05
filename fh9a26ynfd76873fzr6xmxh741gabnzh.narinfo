@@ -1,0 +1,10 @@
+StorePath: /nix/store/fh9a26ynfd76873fzr6xmxh741gabnzh-unit-nix-optimise.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1c3qb7l0x7s04cizfa31vk1km2k982f10swynrn9c42qhb2mgmn7.nar.zst
+Compression: zstd
+FileHash: sha256:1c3qb7l0x7s04cizfa31vk1km2k982f10swynrn9c42qhb2mgmn7
+FileSize: 714
+NarHash: sha256:1ym9sy1bsydxs7cwzqy5v8vkg5f95k194bprl612ir8fn0izwy4m
+NarSize: 1456
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c lz2w1as1p0c2lajnvy2iif1i3vqh189a-nix-2.34.8 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: j2q46al8zys4i4356l68jidxzm0mj309-unit-nix-optimise.service.drv
+Sig: korri-cache-ci-1:hXpOqgGIq5oAa/bi6h/0Wcd2zFU4HuJlVeKpBvxPrx9C5kC77uBD5MATPe6K7/9fVcvN8zRRpWNWjsWzimHHBQ==

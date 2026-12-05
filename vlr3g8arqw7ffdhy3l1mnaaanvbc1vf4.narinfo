@@ -1,0 +1,10 @@
+StorePath: /nix/store/vlr3g8arqw7ffdhy3l1mnaaanvbc1vf4-unit-systemd-user-sessions.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1vkfxzsq7npj7lqc0zzsshc1rjcmidch1xdw7y59xlbdfqsm2299.nar.zst
+Compression: zstd
+FileHash: sha256:1vkfxzsq7npj7lqc0zzsshc1rjcmidch1xdw7y59xlbdfqsm2299
+FileSize: 561
+NarHash: sha256:19rizyj2g7pc76gh89mbjmkapnf7z8w11jfm57iv3gad67cn16dm
+NarSize: 1208
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: q7pslf1rzqrjb8d8ag17llba7zrv2kms-unit-systemd-user-sessions.service.drv
+Sig: korri-cache-ci-1:LI99HJHdQNhxL4KjTXf7dvDCAI78+A7lcJAyI+VzGGwIxvvR0FYiNT69iY6CNbNjSNIJTXLp8VN603iMnKQ/DA==

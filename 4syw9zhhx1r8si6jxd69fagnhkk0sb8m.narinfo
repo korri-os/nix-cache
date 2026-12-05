@@ -1,0 +1,10 @@
+StorePath: /nix/store/4syw9zhhx1r8si6jxd69fagnhkk0sb8m-unit-modprobe-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0vwxdlphc3xm7ld17bd2dna0cl2xz338hj8zrydfmjm7y7rcv9c8.nar.zst
+Compression: zstd
+FileHash: sha256:0vwxdlphc3xm7ld17bd2dna0cl2xz338hj8zrydfmjm7y7rcv9c8
+FileSize: 609
+NarHash: sha256:0sl8qnp3bh71z6jc4h2hg2i0rsg9dxj9nbpxrslylmja776ic6v7
+NarSize: 1272
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 ry7lwn1b1hvaxfshfgzgwc1260jj9rwd-kmod-31 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 3bv7jw56gar2yy5b4bpw22xc19hp74px-unit-modprobe-.service.drv
+Sig: korri-cache-ci-1:6Zm1/zfOpNxtp1RtHBiIooaKs1ZTx5fugqUPRYUeFwoXBAyRYAJ+IXdWOdTJUroEQTNS48hEGcIuS0N7jLnnAQ==

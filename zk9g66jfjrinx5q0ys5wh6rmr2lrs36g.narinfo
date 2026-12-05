@@ -1,0 +1,10 @@
+StorePath: /nix/store/zk9g66jfjrinx5q0ys5wh6rmr2lrs36g-unit-korri-local-signer.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1qklkbgrfss2kkadj4sqbdbijqkl930q0qs0h2ym9772iwl1zdnm.nar.zst
+Compression: zstd
+FileHash: sha256:1qklkbgrfss2kkadj4sqbdbijqkl930q0qs0h2ym9772iwl1zdnm
+FileSize: 1179
+NarHash: sha256:1dn9dczmbkpsc7qd5gc8b06i0p9xi3flp7biibznzak0ca35p37n
+NarSize: 2688
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 5aszyd7116ij755836j0z77mh4f7ygjz-unit-korri-local-signer.service.drv
+Sig: korri-cache-ci-1:F10Yqn8/FKSUiRdrUR1jhvptV0Hew4zDXUWRdvTB/csGgu6+HWIs9SmZypx/gXHqXvBQ7pCE6QjQVywI6JByDQ==

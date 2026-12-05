@@ -1,0 +1,10 @@
+StorePath: /nix/store/l41mnqp85ki5zdabgnwl9f60yx9s5z1y-unit-NetworkManager-dispatcher.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1vclvxa6v1f0lnc98d6prq0wd8cqi3x1dlxw5zvhg2s9gm828sml.nar.zst
+Compression: zstd
+FileHash: sha256:1vclvxa6v1f0lnc98d6prq0wd8cqi3x1dlxw5zvhg2s9gm828sml
+FileSize: 713
+NarHash: sha256:0va8j1sv8njdkcqrg3s47hycqlkzcgs91flpy3bz65prayyb2llg
+NarSize: 1736
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 qbxkcbbkharkrdfbhh0wwh2zf733pzzg-util-linux-2.42.3-bin qywangg5b27lh6mhkpqni7nizhdpvq6q-X-Restart-Triggers-NetworkManager-dispatcher vgfbf28n6skc4s8ihjpbxi6hlz6il1fs-iproute2-7.1.0 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: grjswikhxij2q1vzdqsyg1pkn39l36r8-unit-NetworkManager-dispatcher.service.drv
+Sig: korri-cache-ci-1:qkqg9yr/1a4T+imMSR16Ma528wIdtNQB7qXrZ6Kx7m/oHQGG8gU8gIYpQD4DkW/QcQrR6AqKZRV4ScHcxMDKBg==

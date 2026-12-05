@@ -1,0 +1,10 @@
+StorePath: /nix/store/54js1ci70jns76mnxda9vk8nmyqmr96p-unit-systemd-nspawn-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/007yarsb9skx88fydw66adkf08ikqz8sc5c4zxywc1y237jwj6s2.nar.zst
+Compression: zstd
+FileHash: sha256:007yarsb9skx88fydw66adkf08ikqz8sc5c4zxywc1y237jwj6s2
+FileSize: 580
+NarHash: sha256:1k2810y7zw81xjqhnd3pg7c2d7rnqgz3dnb2nyblbsqvznbdvlm2
+NarSize: 1224
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 4zzd4pnm1y11l6pi7rx63nm4spa2k12m-unit-systemd-nspawn-.service.drv
+Sig: korri-cache-ci-1:SHwJCS18lHF7M3DknM9h+JnxLf8AUaXCo/kH1DyPwEBV9wrI2bAAMhgLgD0mZYNZYe4pAcdUwBCbSyp+fvXKDA==

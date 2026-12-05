@@ -1,0 +1,10 @@
+StorePath: /nix/store/yii6aipx3vkm57k5vfbmss34cqhra0l5-dbus-1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/094wdvssxbmrzsvgpj9sc3x7lg0p3xbll8jiapv914dkv6m94br9.nar.zst
+Compression: zstd
+FileHash: sha256:094wdvssxbmrzsvgpj9sc3x7lg0p3xbll8jiapv914dkv6m94br9
+FileSize: 3539
+NarHash: sha256:0cb53ykyix3a078qgbi6dbjp29c3c01yc0qp79dvf2g9yns60fq9
+NarSize: 16376
+References: 7sz8g3giks4f6d659dgr5jybs7a2skrk-rtkit-0.14 96rqhn4v4kplywh9w3vpd44lggx60n4w-inputplumber-korri-resolved-0.75.2 ax1vsipwl927f7y48f7ly8wb6jx5kvjp-korri-game-freezer.conf bh7karc6ky6iyrzicn2adjl19aczwgcf-networkmanager-1.58.1 dr9dflpjm2jq4gyhvqw4l0p4v85f4ksw-polkit-127 kik5qyy1h61vkhamvi53l0iw18zfp4gh-dbus-1.16.2 l2z82zivkv459y49f81anb5x2jzhx5vy-wpa_supplicant-2.12 nb29m4n6sgq50sylz05ljdr1lnihyh37-modemmanager-1.24.2 r1rbn6mnl46gdbzrm7rbwkk496xam8yb-korri-shell-freezer.conf sxl781hkxg725b9cmwzgcvmq4fv4hnvp-bluez-5.87 vdb2gb5x022n7i4w3cvfv8rcsqv7cnw9-system-path xazm7bxvidwb46fk0zfvahj4md4h2y13-korri-inputplumber-dbus-policy
+Deriver: 1rhsjh4gbynd4c0rhmi77qkiypq8bkmv-dbus-1.drv
+Sig: korri-cache-ci-1:jz+h9zQgrD+sPjpmk4aAf2oZX1ig265C3eJgfhrSLUGYylr30pDkdGkItgUtHBcPafv+0N1M9p4J6uF50sJSCg==

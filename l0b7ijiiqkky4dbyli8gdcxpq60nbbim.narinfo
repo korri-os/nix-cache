@@ -1,0 +1,10 @@
+StorePath: /nix/store/l0b7ijiiqkky4dbyli8gdcxpq60nbbim-unit-bluetooth.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0hhc7v8v6ni3wbspwqkznlb2xnyrl42mbmd4pbiqjc6v777v7vwp.nar.zst
+Compression: zstd
+FileHash: sha256:0hhc7v8v6ni3wbspwqkznlb2xnyrl42mbmd4pbiqjc6v777v7vwp
+FileSize: 918
+NarHash: sha256:0cir02cb0dprlfbp2lrs6ia15dq29n1v0n5r0mphdp4gz27gdfws
+NarSize: 1808
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 sxl781hkxg725b9cmwzgcvmq4fv4hnvp-bluez-5.87 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 5kk9m96akqh7w75w4k9pzz8m5vm1gk5w-unit-bluetooth.service.drv
+Sig: korri-cache-ci-1:sEcCIyeRTPrwoSafgKBW5H95zV7uISw+zj5ldeU51SYDWz/kI1HwoK22I2U9kXDU2jDX2H9StnfG/mQcn3kRAQ==

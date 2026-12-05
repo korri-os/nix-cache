@@ -1,0 +1,10 @@
+StorePath: /nix/store/pbvirpgska0v2zghhjvnxfymlzxh04fh-unit-systemd-mkswap-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/18nvzinm8cd32cia10f2lfmi693jpfnpw49y13mfykgv92281yi2.nar.zst
+Compression: zstd
+FileHash: sha256:18nvzinm8cd32cia10f2lfmi693jpfnpw49y13mfykgv92281yi2
+FileSize: 595
+NarHash: sha256:1y7rzw3gq3zdxkfnqw5i4blpm37wn49ylx30690qaxwxhx9cglhh
+NarSize: 1344
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 qbxkcbbkharkrdfbhh0wwh2zf733pzzg-util-linux-2.42.3-bin x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: h0m1qrjwrin3lrq0vdz64q7sjza7blkg-unit-systemd-mkswap-.service.drv
+Sig: korri-cache-ci-1:W1vGvfk85YGyg3NURTBq2Y4mZR2Rr22vPb5WShtBqeV16JuWN0wOvZ6G4JE0Phd7dqROYeGA8pyh8V9V0euaBg==

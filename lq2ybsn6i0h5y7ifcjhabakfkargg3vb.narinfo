@@ -1,0 +1,10 @@
+StorePath: /nix/store/lq2ybsn6i0h5y7ifcjhabakfkargg3vb-unit-wpa_supplicant.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/07nhyf4whk6kvmcnvngmhc2237xkh197zlh1a2h3ifd0vpky9g1r.nar.zst
+Compression: zstd
+FileHash: sha256:07nhyf4whk6kvmcnvngmhc2237xkh197zlh1a2h3ifd0vpky9g1r
+FileSize: 1312
+NarHash: sha256:19ghxxazk9zvfl5dc2hpfv81q1pdbbg0942ji8brjqxfwv5f031z
+NarSize: 3408
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 akkqp8q9rx2qnmcji5wfghbbvc32kf38-X-Restart-Triggers-wpa_supplicant fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c k3mrmm1n4alf9d2nalvpxjh29ikp7ldr-unit-script-wpa_supplicant-start l2z82zivkv459y49f81anb5x2jzhx5vy-wpa_supplicant-2.12 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: x8dm0i2laqasp8sdafvf518a27yglliv-unit-wpa_supplicant.service.drv
+Sig: korri-cache-ci-1:1xfbqfsWWaJA53oWRHjJuGzoOIpTqIxzo0/XL2kspgBfnieX9gfnAP17vna1cqHO06buImqDgosBfDzlbys3Ag==

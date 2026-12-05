@@ -1,0 +1,10 @@
+StorePath: /nix/store/bpld5ir461w920vj6yw64zsj2bzqay2l-unit-systemd-resolved.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1g728n7r11ppciy20bg3pn8ick604dj1pj6n3a70ghrablx3w93y.nar.zst
+Compression: zstd
+FileHash: sha256:1g728n7r11ppciy20bg3pn8ick604dj1pj6n3a70ghrablx3w93y
+FileSize: 618
+NarHash: sha256:0j6cskxs8a1fvjakhgxwhhn4k4dq0czcwiqzzj0bnyl6z9s4lfwy
+NarSize: 1328
+References: 0h2dr8qpn47f0jyd3xhrcb3mqxwkc3lb-X-Reload-Triggers-systemd-resolved 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 76g5hj7jgw4wcblsbl7vpdl4qmhshvlj-unit-systemd-resolved.service.drv
+Sig: korri-cache-ci-1:B9uvdJrH3JQgV4oiyyVaCZ+uRHDI+MPw9IAXAVXQ+Zrq6gsZ1Rxg6fu26S+jxgvCeSn2KUZwDw0u5J2hIvpzCg==

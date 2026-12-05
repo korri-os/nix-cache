@@ -1,0 +1,10 @@
+StorePath: /nix/store/34zh3hy9xin4778qxy327xs51fi3pmhd-unit-systemd-remount-fs.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1grpnsp5z7jfzskxfczcrr5mifl56rbawvpdjypx6rlmdfgqdglr.nar.zst
+Compression: zstd
+FileHash: sha256:1grpnsp5z7jfzskxfczcrr5mifl56rbawvpdjypx6rlmdfgqdglr
+FileSize: 594
+NarHash: sha256:15whlglfafv448wpa2ykp0vysk8ijq0s6yf7mp0d5c63lg2rk88p
+NarSize: 1248
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: sgd2sqdn1pg5yhnl12k11p7l16xfj6b3-unit-systemd-remount-fs.service.drv
+Sig: korri-cache-ci-1:HYHa1EOkKV2PBeXrhxWYfv4DCJWad8HjvZGIDRPGb/CJP8KTVVwysvrZXAU9yZXSvMh556XHxblQMBUzBm1PAA==

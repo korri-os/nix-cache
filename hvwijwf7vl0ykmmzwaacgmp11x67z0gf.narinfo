@@ -1,0 +1,10 @@
+StorePath: /nix/store/hvwijwf7vl0ykmmzwaacgmp11x67z0gf-unit-korri-backlight-up.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1nl9bmwf6yrzmydc9arrjsw9x4y6wyacawag522ljmzlfdhkkry1.nar.zst
+Compression: zstd
+FileHash: sha256:1nl9bmwf6yrzmydc9arrjsw9x4y6wyacawag522ljmzlfdhkkry1
+FileSize: 803
+NarHash: sha256:1xqd9a67z6qkgg68sdfq935h8xw0vbbmpwxd7lk5fjdx84c6f8vn
+NarSize: 1640
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 fplk9cif3lr34d11k1j11vpc0xcxp4a7-korri-backlight-step i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 87dsi36v9ydzfla5i2kl05dsq7rn8pd0-unit-korri-backlight-up.service.drv
+Sig: korri-cache-ci-1:RW634s+GHtncxWioyD7mKsqePYVo3/Jz+8GP/rX3YetW2xad7dWRYNwnvCXJVyFx/lQduBji7HAc6eIBq0J/CQ==

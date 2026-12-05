@@ -1,0 +1,10 @@
+StorePath: /nix/store/x7qbdrcb4k44c317v85ykgrp9l309r7b-unit-systemd-journald.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/106l4c4lrac89gnxw2486dd49c15m61fwxcp8ly0cw3n7jb9y78j.nar.zst
+Compression: zstd
+FileHash: sha256:106l4c4lrac89gnxw2486dd49c15m61fwxcp8ly0cw3n7jb9y78j
+FileSize: 610
+NarHash: sha256:0yai0y2bwcwlqjailn3zx3nl48k4ra20hdsmq4wc2k8535xd0iyw
+NarSize: 1296
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c j7cj72542bbingzq15glkhmigm30kzyi-X-Restart-Triggers-systemd-journald p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: k8wwx8v176s5vn5mjr4nzznb0wm186i8-unit-systemd-journald.service.drv
+Sig: korri-cache-ci-1:iGpId5ve7s8g0ryCeFdWVjlJnxYiMkiXQGuxUm8yOMaZIiYhcmobEw7tzZcUKQzpC3ndHhMGqM9uBh6lfsgxDQ==

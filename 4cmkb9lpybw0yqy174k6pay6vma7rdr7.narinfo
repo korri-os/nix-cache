@@ -1,0 +1,10 @@
+StorePath: /nix/store/4cmkb9lpybw0yqy174k6pay6vma7rdr7-unit-pipewire.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/00g2rym1kgsk481f4vc5vdimss778wvwr8d0piyixbfh346kpwvy.nar.zst
+Compression: zstd
+FileHash: sha256:00g2rym1kgsk481f4vc5vdimss778wvwr8d0piyixbfh346kpwvy
+FileSize: 655
+NarHash: sha256:005ki4h5lpad3xm3gz8hv6fcmppafa5wl3mscf07hdiplivzcp4b
+NarSize: 1424
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c8h2dgpr8jiwxnlpd3754gp7fa54hkdq-pipewire-lv2-plugins fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xbgh7rrkpckb9rw4jyli0ahqldnxf6qf-pipewire-ladspa-plugins xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: mvncsbxblqcrirwrzbxjyn6v0j51n67h-unit-pipewire.service.drv
+Sig: korri-cache-ci-1:ildO8X2pt32kLCwNKt8qndx3VlQ57GHg2HCeFiZVBu4ZCG88TNplC6vIFl31IqBX5VrPCW6fmN9ocjMrCq+5Dg==

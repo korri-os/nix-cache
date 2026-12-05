@@ -1,0 +1,10 @@
+StorePath: /nix/store/m0wqhzwb2mvdj4zdh5iic4dv15pz2dwb-unit-obex.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1acc22nyjqllvvrf3bbcwacjvrwq20k904zpgijkfz5rgh5jr12l.nar.zst
+Compression: zstd
+FileHash: sha256:1acc22nyjqllvvrf3bbcwacjvrwq20k904zpgijkfz5rgh5jr12l
+FileSize: 526
+NarHash: sha256:1aklp51qmnzygjm7bajkcgk5c992s8c534l1n69p0xgjphzk46af
+NarSize: 1168
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 0y9liwrxy6ggw8ap3ji2qzq9z6b36jj1-unit-obex.service.drv
+Sig: korri-cache-ci-1:0yL2oIK/JCYgIOlJodNHKAYnCnmNevmrjztm0mLGaon28CpHR6jsnsAna0IJV38B++gMldnCbgNYfbIS1mKiAg==

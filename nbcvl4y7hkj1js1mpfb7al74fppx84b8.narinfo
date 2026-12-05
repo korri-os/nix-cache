@@ -1,0 +1,10 @@
+StorePath: /nix/store/nbcvl4y7hkj1js1mpfb7al74fppx84b8-unit-systemd-journal-flush.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1g4ma1q5sjgmzq8pllk9j0j17hd5cx40vav8y150n2s9kbs31vnl.nar.zst
+Compression: zstd
+FileHash: sha256:1g4ma1q5sjgmzq8pllk9j0j17hd5cx40vav8y150n2s9kbs31vnl
+FileSize: 562
+NarHash: sha256:0x30rjspaqj6v7z0aq3bndy26hb1zlvqfx2pbdca2vficd27qhqy
+NarSize: 1208
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 6nrbjaz2h9w0lysm1123xlf3bcjsk3v0-unit-systemd-journal-flush.service.drv
+Sig: korri-cache-ci-1:WkzQT0+WazxaDhstQc2swf1S4Gee3ll10uoCiKUr48K7aEmU1YWRtwtQ8JlPqDdyGAEOEdzc0aVNnzYP0TFaDQ==

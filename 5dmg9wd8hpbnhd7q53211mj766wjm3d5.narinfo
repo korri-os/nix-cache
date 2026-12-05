@@ -1,0 +1,10 @@
+StorePath: /nix/store/5dmg9wd8hpbnhd7q53211mj766wjm3d5-unit-getty-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/15i1zlj1xk888fmsavxhkalf2drxc6cnfl8z0rjbwr7yh5l7n1qy.nar.zst
+Compression: zstd
+FileHash: sha256:15i1zlj1xk888fmsavxhkalf2drxc6cnfl8z0rjbwr7yh5l7n1qy
+FileSize: 753
+NarHash: sha256:070glybxbh68mp9h3nvhy6g86p8idnjjlan69c8sgncpcawpzn14
+NarSize: 1520
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 9cdd3lrps3aq210dhhzl6b0q53n66hhm-shadow-4.20.2 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 qbxkcbbkharkrdfbhh0wwh2zf733pzzg-util-linux-2.42.3-bin x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 9vgaps0fbvg1vy65xs95nilidyg33104-unit-getty-.service.drv
+Sig: korri-cache-ci-1:bld+3MLpcj9IjJteemdSWVyoxfBeDx2B7XphytocmejxpO4I1Uqd5ELKH3E/xxOhwMr/MkCWJ2JI9dWUJyfvBg==

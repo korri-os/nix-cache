@@ -1,0 +1,10 @@
+StorePath: /nix/store/qn9yc5s2kyybz3s41qrn3f27kbja8sq5-unit-korri-input-source-guard.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0b11670fb0lirifgc3dfipm3cx1kgl92binma4hn79lrbwqqmvn0.nar.zst
+Compression: zstd
+FileHash: sha256:0b11670fb0lirifgc3dfipm3cx1kgl92binma4hn79lrbwqqmvn0
+FileSize: 722
+NarHash: sha256:1ar3630dkjhik8yc35kmcdkyja4x4drf6zb6ybnqqw4wm93zxfly
+NarSize: 1640
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: h285rklww2cg3bl4vimqp0dgicc92yml-unit-korri-input-source-guard.service.drv
+Sig: korri-cache-ci-1:m8PBYjR9V6jDZinvoyqqjjjZPAn2L5e+Rpiyp9D1vQ82iNlt3IUhivUPZHUx6d6OtbgxGjpsfRWDaN+ynPocDA==

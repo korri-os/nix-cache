@@ -1,0 +1,10 @@
+StorePath: /nix/store/67k95r1kyd8gkysr4sh8agaw47fjl71j-unit-sleep-actions.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0q66945abqc38ggl8kigr316k6i91pk7jany3qp799xgxww82smp.nar.zst
+Compression: zstd
+FileHash: sha256:0q66945abqc38ggl8kigr316k6i91pk7jany3qp799xgxww82smp
+FileSize: 729
+NarHash: sha256:1sfyr2c4sd3bkl31ji8ly4awx67h6z8099wkh5plq10w205mygxy
+NarSize: 1536
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0 yqb5klv6qqq4mf6k4nyj6f55ycdxpqr4-unit-script-sleep-actions-pre-stop zyfjp0yq1hllcswfhm13djmqjjr48j3r-unit-script-sleep-actions-start
+Deriver: kf90a3838npb61ksr29vqrlym7a3kml4-unit-sleep-actions.service.drv
+Sig: korri-cache-ci-1:K/HfxqrR0DhgN8NLK+tYUDEbq8YABd/jzG88XU9G4cuCYO2YKOZWT1itGvKIKNxVO9LmJgCA9NxV9sahTzbfBw==

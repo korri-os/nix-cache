@@ -1,0 +1,10 @@
+StorePath: /nix/store/zb7izbhm1pzj1hpwys4xiipqi22axlgp-unit-nixos-activation.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/08issk94kw84favd8llyq40162phir4zqd5wzj6z9qpqxprvaqc1.nar.zst
+Compression: zstd
+FileHash: sha256:08issk94kw84favd8llyq40162phir4zqd5wzj6z9qpqxprvaqc1
+FileSize: 709
+NarHash: sha256:12vabqsawsk7s7hpcxll8mmfi7j2zcfp89iswl95if2f29c5ba3n
+NarSize: 1456
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 5hqw87d6km9if64vxwq1rbwg953ybplf-unit-script-nixos-activation-start fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: cdr00m3782wrkkvssli5jp3x001by2k3-unit-nixos-activation.service.drv
+Sig: korri-cache-ci-1:eeWpfqwLANS1wydfLCZMeOu4Wcf0KtZtvW7z4QacprEInb+lMXJqrlNS8EAoRZiqmBp7fF3n8zIBGfPmdzw6CQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/yj9j01r8z6p6q117mr6bw5hwk0a7s6sa-unit-systemd-tmpfiles-resetup.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1y3z2ks1689gi7r7g7f8cv75hhw51j87zdjxhq143yshsx1v9mgs.nar.zst
+Compression: zstd
+FileHash: sha256:1y3z2ks1689gi7r7g7f8cv75hhw51j87zdjxhq143yshsx1v9mgs
+FileSize: 907
+NarHash: sha256:19cl09bc3i7dims4n392vdn0nm3k9nlwqwyr6iyjmgg9dnbf371j
+NarSize: 1856
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 ciiphq4mg51ycjwjij3fcr6a3cprgd0v-X-Restart-Triggers-systemd-tmpfiles-resetup fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: ph9iy8vbydva4vkc8nbnlvrvks1m1qiq-unit-systemd-tmpfiles-resetup.service.drv
+Sig: korri-cache-ci-1:npu4fUG3VaIAOFHP3inoYQWTs1SYG43gAYyoTotofl7R8ynYj2iPzbenRspI8dh6uS9pZPqU9qWpLsnwaHLhAw==

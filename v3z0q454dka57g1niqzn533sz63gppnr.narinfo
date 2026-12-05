@@ -1,0 +1,10 @@
+StorePath: /nix/store/v3z0q454dka57g1niqzn533sz63gppnr-unit-filter-chain.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0q1qx35j7p24q8xg7ipymfs26vxqsj1jxq7bb39qh368x3xkgfrm.nar.zst
+Compression: zstd
+FileHash: sha256:0q1qx35j7p24q8xg7ipymfs26vxqsj1jxq7bb39qh368x3xkgfrm
+FileSize: 624
+NarHash: sha256:0s0mvp7ylmjxrsn9y4qarc271ifyhmrnl0kxlplryr6q20gymcv0
+NarSize: 1376
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c8h2dgpr8jiwxnlpd3754gp7fa54hkdq-pipewire-lv2-plugins fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xbgh7rrkpckb9rw4jyli0ahqldnxf6qf-pipewire-ladspa-plugins xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 1848asl4m5s3w7k9dmiag3r5gkg8bnjs-unit-filter-chain.service.drv
+Sig: korri-cache-ci-1:+OZfULCiKs0IQm6gE3y5EdG2PnMYdHA2olEyje5kzyjTuuqH/6swGCXPDTFKtJSj4SmV7ho1QuDRsIEFo4e8Cw==

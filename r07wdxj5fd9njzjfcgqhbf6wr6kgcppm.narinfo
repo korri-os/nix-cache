@@ -1,0 +1,10 @@
+StorePath: /nix/store/r07wdxj5fd9njzjfcgqhbf6wr6kgcppm-unit-prepare-kexec.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1bn3rf6pf18dikxjbk1mbdzrnvk3wkyxs2ikxcddbmpvhlvqcfm0.nar.zst
+Compression: zstd
+FileHash: sha256:1bn3rf6pf18dikxjbk1mbdzrnvk3wkyxs2ikxcddbmpvhlvqcfm0
+FileSize: 732
+NarHash: sha256:0ffx2gwvg5hdxr4rvf64pc2vxid9rwc4gyjwys4g8637q5zaqc7l
+NarSize: 1560
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c mck3qpaw96k5fgpmadizpgz50ypn54yf-kexec-tools-2.0.32 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 vpyzq9l91czyjckdgdvydbw0qcr99hd8-unit-script-prepare-kexec-start x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: wl92qqdrcinaw7gs73bihdbl2494r6f5-unit-prepare-kexec.service.drv
+Sig: korri-cache-ci-1:rlgjx9F7qmyLi61ov6PDoUcI9Hj1xZa9B3kNJ/OEXbAxYd8rzB3TsQySDdBGOOB07Mi8iYeLiX3jOMDesZvQDQ==

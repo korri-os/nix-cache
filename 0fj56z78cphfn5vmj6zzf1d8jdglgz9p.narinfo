@@ -1,0 +1,10 @@
+StorePath: /nix/store/0fj56z78cphfn5vmj6zzf1d8jdglgz9p-unit-systemd-timedated.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1i77idfyiwgkfdiil13s482h12hx3n0bghliwm54n4gzb7qm7dsb.nar.zst
+Compression: zstd
+FileHash: sha256:1i77idfyiwgkfdiil13s482h12hx3n0bghliwm54n4gzb7qm7dsb
+FileSize: 533
+NarHash: sha256:069n1cvq5q8x4xl4jd1pl9lg7igddl01zxgzrwsgivqic1w2xdcl
+NarSize: 1184
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: ydb7pr3572ryhri9bm9l743d0wh802vz-unit-systemd-timedated.service.drv
+Sig: korri-cache-ci-1:YHe/6aSnPGGtENnlHwmSR+De6XHpapzi62uZAevFjd+Cju8uoDFWRse+37Up6+gXFY7aub/cWfk1GBQj8RtECQ==

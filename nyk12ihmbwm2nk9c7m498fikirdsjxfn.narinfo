@@ -1,0 +1,10 @@
+StorePath: /nix/store/nyk12ihmbwm2nk9c7m498fikirdsjxfn-unit-korri-boot-splash-handoff.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/1myblh5gi55z2373pcqpdpwji7mq8n0lhyqr0qg4ldi9y5i2yxs4.nar.zst
+Compression: zstd
+FileHash: sha256:1myblh5gi55z2373pcqpdpwji7mq8n0lhyqr0qg4ldi9y5i2yxs4
+FileSize: 716
+NarHash: sha256:0whm5vfq97m3350sxanzpf7dswdcmlycqams8260a1rl5prjnf7x
+NarSize: 1488
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0 y5s6fw48w1rpr4jni4c10higadxaqxfj-korri-boot-splash-handoff
+Deriver: 4xkwgqjh4iyj658d0pdpmxfh3x1d375j-unit-korri-boot-splash-handoff.service.drv
+Sig: korri-cache-ci-1:OVpEn83IdZl8C7VGbxzwoSBK2OCCgWTb0tduH3bTEZ8WjLHalcEkSVWm5h5m4oNiFgc5WmPjDHhMdHFkiElrBA==

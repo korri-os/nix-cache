@@ -1,0 +1,10 @@
+StorePath: /nix/store/nwvd3d616lhq59r2mk70f2icvkyym6g8-unit-lastlog2-import.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-05-4506/0ycsqwc86wykm7m1k16nnwacv9j50qqxdghznixcrxdcmbhhrl0g.nar.zst
+Compression: zstd
+FileHash: sha256:0ycsqwc86wykm7m1k16nnwacv9j50qqxdghznixcrxdcmbhhrl0g
+FileSize: 632
+NarHash: sha256:0m6lbajm2ps1a3xaxw928y8pdy948c7cwl4f0b57xbkr552a2clq
+NarSize: 1400
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: zvwkpiryww9x77fi7y3cwv0pvarpj7k8-unit-lastlog2-import.service.drv
+Sig: korri-cache-ci-1:WLlDlJD7zVzP9aRFXthsAg6OHOiBDZfPI8GCmkFjY7B3BqZq+wWzn4qgNUkrxOGogcbW/68qSeq8LHKy5if9Bg==
