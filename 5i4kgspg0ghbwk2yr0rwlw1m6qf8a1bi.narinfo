@@ -1,0 +1,10 @@
+StorePath: /nix/store/5i4kgspg0ghbwk2yr0rwlw1m6qf8a1bi-X-Restart-Triggers-systemd-tmpfiles-resetup
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/1m7924g34rgg44rbmgprzimz1rx6lnb2i84cwlhcgvhc9cnrmj4k.nar.zst
+Compression: zstd
+FileHash: sha256:1m7924g34rgg44rbmgprzimz1rx6lnb2i84cwlhcgvhc9cnrmj4k
+FileSize: 140
+NarHash: sha256:0i04rrbm9pb167f7aj1lkk0wc9851flcplkk7rzy22in2w4n9jrr
+NarSize: 168
+References: a1lfg9q7v7swv42kbxhzns73bif5d535-tmpfiles.d
+Deriver: 5l1yd93g0l42wzi8h1p0jn938z93dvmk-X-Restart-Triggers-systemd-tmpfiles-resetup.drv
+Sig: korri-cache-ci-1:Q4QxkLIcJEI2HX1jDrtatZRmm/onrxPZVnaiOO5Me0Jyly5CEsX2tD8u9+Hg5VaIFZ2adr32C0XNy1/0Nnp4Cw==

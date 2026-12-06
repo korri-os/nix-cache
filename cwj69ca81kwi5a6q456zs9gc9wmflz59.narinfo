@@ -1,0 +1,10 @@
+StorePath: /nix/store/cwj69ca81kwi5a6q456zs9gc9wmflz59-unit-script-korri-plugin-offline-proofs-start
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/1d9dsh5rll91s8hy8r6i563ijgpl5vjg85rgxs8g5wxnazr0sysk.nar.zst
+Compression: zstd
+FileHash: sha256:1d9dsh5rll91s8hy8r6i563ijgpl5vjg85rgxs8g5wxnazr0sysk
+FileSize: 322
+NarHash: sha256:1vdiw64m77hnps69s9f4zpx28xj79z60r3npfky936hs22b949fd
+NarSize: 808
+References: 6gp5spxlnm37pbiqafh60g9w4sna5av2-korri-image-plugin-offline-metadata idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15
+Deriver: qicwlv8n4j2lqsz81y9cxi6rmii9y3w7-unit-script-korri-plugin-offline-proofs-start.drv
+Sig: korri-cache-ci-1:mXRE2XwJEcBcvNMViLlCieerXGnfyIqdw1cuBK545SR9WISHQt9NR+snpsv/SKZwDqCtfaEY9BLPHd12OeJqDA==

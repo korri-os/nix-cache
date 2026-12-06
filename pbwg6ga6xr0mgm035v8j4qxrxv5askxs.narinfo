@@ -1,0 +1,10 @@
+StorePath: /nix/store/pbwg6ga6xr0mgm035v8j4qxrxv5askxs-adc-joystick-rg353m-7.2
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/17dx5zg2gndcljnh0hkglgc6zkr6kngx2yi7kdlyg0b43ldk571p.nar.zst
+Compression: zstd
+FileHash: sha256:17dx5zg2gndcljnh0hkglgc6zkr6kngx2yi7kdlyg0b43ldk571p
+FileSize: 5368
+NarHash: sha256:0bavr080841mkp1jsn1d72k8586w9l0rzm854116hrnwk0hp4n0d
+NarSize: 20928
+References: 
+Deriver: s7ac8ka4fsbasmbq9pgh2qhkid0rds60-adc-joystick-rg353m-7.2.drv
+Sig: korri-cache-ci-1:7/I8VyY1TJ13X9Fi5H+pvkQXrS3tJU4/KJegu1GLvRgqpH6kvK1DjwcQKzUfK2EFI1Ev1IX6HSr/urFftOWBCQ==

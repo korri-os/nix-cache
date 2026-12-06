@@ -1,0 +1,10 @@
+StorePath: /nix/store/kh962iw2l19vfrmif7famlfsk5mzb929-unit-korri-plugin-offline-proofs.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/1mhslsgmrgr0c0lyspqzc4w1y3p79qjm1qdbhy5r28hdq6f469fk.nar.zst
+Compression: zstd
+FileHash: sha256:1mhslsgmrgr0c0lyspqzc4w1y3p79qjm1qdbhy5r28hdq6f469fk
+FileSize: 802
+NarHash: sha256:0l3sfixawvi6sqd39dzban2saghspinnf4s51n3j7s3gqcycv1r2
+NarSize: 1688
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 6gp5spxlnm37pbiqafh60g9w4sna5av2-korri-image-plugin-offline-metadata cwj69ca81kwi5a6q456zs9gc9wmflz59-unit-script-korri-plugin-offline-proofs-start fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: glawfg4aidqmdq196mfwa2d7hfrczcvy-unit-korri-plugin-offline-proofs.service.drv
+Sig: korri-cache-ci-1:CxpNNZ154heM5YGp6T5+7zv4cHxy2Mif/SZoRVEiMHdM/fYa3R/1I1gF++yC2D0GnawD4CA9kdQOz8+4FPT5Bg==

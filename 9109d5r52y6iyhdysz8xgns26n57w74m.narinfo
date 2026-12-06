@@ -1,0 +1,10 @@
+StorePath: /nix/store/9109d5r52y6iyhdysz8xgns26n57w74m-device-tree-overlays
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/0i9vdqdffgffcirdy434ajw68x06lxnl67avn77g9l02bzd3a51j.nar.zst
+Compression: zstd
+FileHash: sha256:0i9vdqdffgffcirdy434ajw68x06lxnl67avn77g9l02bzd3a51j
+FileSize: 25212
+NarHash: sha256:0pyd5b4hfwvrydan26icsccsdvp43mhy64s5mgjm486pyvp04sn3
+NarSize: 124808
+References: 
+Deriver: 3z3dhp51p2mf95djnxh4hq0dv5cjcm4n-device-tree-overlays.drv
+Sig: korri-cache-ci-1:ZexUwbC63HdVnDwVveHKtJTJNL3TNx+bJsu55ig7jnWay2EmRadbIq7/m4xJpHbcWMnUGMJdWqRJwg+u6t8tCQ==

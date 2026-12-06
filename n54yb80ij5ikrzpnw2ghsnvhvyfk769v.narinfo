@@ -1,0 +1,10 @@
+StorePath: /nix/store/n54yb80ij5ikrzpnw2ghsnvhvyfk769v-unit-wireplumber.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/1m179l8h10c8fsj4fq29h9wi441i63xfbi2hbzm4a9aip0xhbd1v.nar.zst
+Compression: zstd
+FileHash: sha256:1m179l8h10c8fsj4fq29h9wi441i63xfbi2hbzm4a9aip0xhbd1v
+FileSize: 741
+NarHash: sha256:1b43qx0n4d67na13gpvc2vrmjd9f6by2xkd7i2l8mkz2pss5jm5k
+NarSize: 1584
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 83mks9z1bya01dc5hi03sxkrrvbd2zq4-wireplumber-lv2-plugins bd57mkdd4rk6s2b99xsza280awgd5xhd-wireplumber-configs fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 v5v21yi01lvanrsj8ilraxncvzffdsg7-wireplumber-0.5.17 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xbgh7rrkpckb9rw4jyli0ahqldnxf6qf-pipewire-ladspa-plugins xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: f7vcdl3136q7pnmng17vilabph4x7hqr-unit-wireplumber.service.drv
+Sig: korri-cache-ci-1:SiwtjBZxh7oY3+nwcdwSZSO8OAVfFxh9i5C0o7fhB66GpAAFFJeeB9xNhwUCGqs2IQw+juwa53nXpg/6O2a9Bg==

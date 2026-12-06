@@ -1,0 +1,10 @@
+StorePath: /nix/store/hlgp6d79ic6vbinwgvfr797x13c2nvgz-linux-7.2-modules
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4512/0q299w4vwp9zz08y3cx065nz4kblikp25az4b5nki56c6cshiwyf.nar.zst
+Compression: zstd
+FileHash: sha256:0q299w4vwp9zz08y3cx065nz4kblikp25az4b5nki56c6cshiwyf
+FileSize: 1485030
+NarHash: sha256:1labvk7pnhv0xa7lwqwkklqhfz7pgx359di1ah8d47wcwngk03q7
+NarSize: 8512824
+References: 4m9ri3jwf7qcyzjaagg25f7kf9bgph7r-linux-7.2-modules ijgzs39iybskd7a69k62y6a06z747swj-rk-mpp-service-rkvenc-7.2 kvxbc20kxpbr6sza7knw6jq4iwq3x0px-panel-sitronix-st7703-rg353m-7.2 pbwg6ga6xr0mgm035v8j4qxrxv5askxs-adc-joystick-rg353m-7.2
+Deriver: x158z878in5qsl9b6wilzs9n21hwl2fh-linux-7.2-modules.drv
+Sig: korri-cache-ci-1:MUnNf67+8TBk05Z5QqI6S4XPA4B3Wxdl/nf+e11qmG5E2UdidloBGqLVHVdTQlo3IlMjST8bHMVZKbsXIf33CQ==
