@@ -1,0 +1,10 @@
+StorePath: /nix/store/hqw9sap9887sq0ls7v775cq2l03gygky-unit-systemd-modules-load.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/0ig2gydrjwr8bwwywwxs2x5469n3z5iv35x86fi0sq53nxwvza4y.nar.zst
+Compression: zstd
+FileHash: sha256:0ig2gydrjwr8bwwywwxs2x5469n3z5iv35x86fi0sq53nxwvza4y
+FileSize: 626
+NarHash: sha256:0c2a9vjmgpmj6nmh2qqwgf7xqk7c5v03fz1mdmmfcwyhfp777nll
+NarSize: 1344
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c l0airg1z7fmq1gisvzfd67zjxwcn0bfd-X-Restart-Triggers-systemd-modules-load p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: xzd6lbxq3rp81sc0q42x3p7rciivvkhm-unit-systemd-modules-load.service.drv
+Sig: korri-cache-ci-1:VEuxCpWLKji5u3mpD9p3Hwnq5x6ZdYVe7MndyOHD4QOOL+o/eoln60y+MSXUn2mnNSbUwmqsyL1PgtsH70hqAQ==

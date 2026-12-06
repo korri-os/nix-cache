@@ -1,0 +1,10 @@
+StorePath: /nix/store/0dwqjsp6ps5nq4fs2w93p76jxjy66p4s-X-Restart-Triggers-dbus
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/08xr55f4z1wn4v75xz22cxrcffqrqyw83wbbd7hy2zgskca221c3.nar.zst
+Compression: zstd
+FileHash: sha256:08xr55f4z1wn4v75xz22cxrcffqrqyw83wbbd7hy2zgskca221c3
+FileSize: 133
+NarHash: sha256:0b9rb1bvcyq2b7nqbj2ndqqxsx16sx1cqavdv6kbfvrqpwf0jldg
+NarSize: 168
+References: v3c370c4pmbl54wyik7g6si2kill2rp3-dbus-1
+Deriver: 8ad3xwx1wfjs6v55537qpzizfqjkb0zv-X-Restart-Triggers-dbus.drv
+Sig: korri-cache-ci-1:10YVSY6BBIS1ZYcazDhPq8XkaySh7uiOvsoaRd32vI8SCsuSlypT/0Kn2Yo9uRfuxG/0G0TEWhSopsZK99VzAg==

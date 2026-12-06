@@ -1,0 +1,10 @@
+StorePath: /nix/store/nhn67w38hrhdm0blslxslby16b09217k-unit-systemd-networkd.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/1q9n6m7i4nfyfs0svssnk3gizcc85xns1mghs7z2kw2w8njf1r6l.nar.zst
+Compression: zstd
+FileHash: sha256:1q9n6m7i4nfyfs0svssnk3gizcc85xns1mghs7z2kw2w8njf1r6l
+FileSize: 682
+NarHash: sha256:1vmajxwnk36g0sh9vmqz0wlnmcd1plhicmx31qjhpijlfvdykflh
+NarSize: 1456
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 rdk4ivnd24gm3w8mn89nzdp77iggy01y-X-Restart-Triggers-systemd-networkd wwli05nd1181vpw6l9h10fzp0icnkdbw-X-Reload-Triggers-systemd-networkd x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: mz604c6bmnp9908ykgxj5mdzwcvy4lkk-unit-systemd-networkd.service.drv
+Sig: korri-cache-ci-1:Rh3JkD9IUgqp2UbdtdpBIO7xTBtQjzYu0833rSTBVNMDVSGY7Dm5ErcEi4xPsH/j4UBKvO3ex/oUG/+G8JQsDQ==

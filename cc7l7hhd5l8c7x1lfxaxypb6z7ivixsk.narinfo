@@ -1,0 +1,10 @@
+StorePath: /nix/store/cc7l7hhd5l8c7x1lfxaxypb6z7ivixsk-unit-systemd-udev-trigger.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/0l84cjlgw77qg35l1rwp5asdrg1jw05rf5vyi4dpvy8bd55nxc9a.nar.zst
+Compression: zstd
+FileHash: sha256:0l84cjlgw77qg35l1rwp5asdrg1jw05rf5vyi4dpvy8bd55nxc9a
+FileSize: 656
+NarHash: sha256:01znkgzqrcvbvhk17pgpv33151v1p78r805iknzax4irj1h56034
+NarSize: 1408
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 611akav0ahncmiq2yqcbzynvbpwr4iqa-korri-udev-coldplug-modules bqs3bl36viszfac3wzlm4zk6iifpbbh5-korri-udev-coldplug fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: al1j6d1n8njybaj5rmd5vd09pddz8qfn-unit-systemd-udev-trigger.service.drv
+Sig: korri-cache-ci-1:WwdACHgpD45e/Qy+lu4GiRPPLiL773R9n6kvnSefVfxYvFmLh/+b4DtfswO089znrACJuU8Xv6ZHQsNR/AfTDQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/3vy85y34xiry8aczcalnnnc0dcj8bqbi-unit-korrid.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/13i59jz3mr9pfvpm2kd83mjfy2g179f0z3j3w715s4l19947jhkj.nar.zst
+Compression: zstd
+FileHash: sha256:13i59jz3mr9pfvpm2kd83mjfy2g179f0z3j3w715s4l19947jhkj
+FileSize: 2484
+NarHash: sha256:17qix9ghwmx68wycwx5svax29qgzvs9q0s5c5iqgjxwrhvrhs2g2
+NarSize: 6616
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 2zz6cc0bxfvba6ll49kd8y29wpfqq24x-korrid-rgds-host.toml 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 gnadg5slifq2r638xvz4pv6vrsdl9xkj-systemd-261.2 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c j0d86inmdqwknihdd7vi7dzbqhc6cq15-acl-2.4.0-bin ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 rl3fq8xzcja486q5r5h8s3y9712cfp9q-korri-game-audio vs5cibybw1fjxk1dwxsxpg32p6hpy61d-99-korri-game-pulse.conf x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: zdj2k2qq8a9nii6lcfhzqj7m8plcm9xv-unit-korrid.service.drv
+Sig: korri-cache-ci-1:ewjXlUQNJWuLnqt2SzNx1iRJfGUlkXos46GFAjMS+KE5pfpUu7gPdxgLdgvYSk/mlRyGIXn9SP1H7pjYA+nUDA==

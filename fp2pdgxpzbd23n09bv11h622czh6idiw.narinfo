@@ -1,0 +1,10 @@
+StorePath: /nix/store/fp2pdgxpzbd23n09bv11h622czh6idiw-inputplumber-korri-resolved-0.75.2
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/08m7jgg44yy509508syp7mirsi7wahqkpgwlhd6plla1zmw2fbd2.nar.zst
+Compression: zstd
+FileHash: sha256:08m7jgg44yy509508syp7mirsi7wahqkpgwlhd6plla1zmw2fbd2
+FileSize: 4578698
+NarHash: sha256:05d1k0v0znv0sk5aar2kfqxdpam67l89k3ys1my7ln38210a2745
+NarSize: 12552336
+References: 99al6q9wd3jg1qs43fvmllx7vakazm8x-glibc-2.42-51 biihsjk1ndvj6sf06wv5rai9v4jsnzba-gcc-15.2.0-lib m8l7z00nzzza78hsmva18q60yq11rc3c-systemd-minimal-libs-259 ws16vr6j08yvzzbwvqbxwn8smqnd1h3s-libiio-0.26-lib
+Deriver: w08klxs6sz81vk707pv101qb8dx47gb8-inputplumber-korri-resolved-0.75.2.drv
+Sig: korri-cache-ci-1:+nlnQEmxaHCn4OPM5PFkfNyCKrabj5xM82fj9JeiFNcMwltnPZv5oweRQ5vLaEewE5PedpG7jca8LjAmHeiwCA==

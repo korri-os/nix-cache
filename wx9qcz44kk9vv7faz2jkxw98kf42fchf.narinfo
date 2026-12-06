@@ -1,0 +1,10 @@
+StorePath: /nix/store/wx9qcz44kk9vv7faz2jkxw98kf42fchf-unit-usb-gadget.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/0hv75nz53i6l5sya07g7c73cx3s88nhq04hjgdsnyq3r7w4p8365.nar.zst
+Compression: zstd
+FileHash: sha256:0hv75nz53i6l5sya07g7c73cx3s88nhq04hjgdsnyq3r7w4p8365
+FileSize: 876
+NarHash: sha256:144zh4x9pvxdmsa22vxhfpbxjibk5j30109fc6vn89xv7claig28
+NarSize: 1888
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 cc5w8x2zx85gwmjrvf3d1nl8x65vq0ir-unit-script-usb-gadget-pre-stop fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c m3gnp81whvfbisnr619haq7xr4ss6z8p-korri-usb-gadget-configure p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: wq92m3gik6np5cyyv513bacsaka1gkrg-unit-usb-gadget.service.drv
+Sig: korri-cache-ci-1:52Vmk+bA+i1/KYb+m9SHUQVfw4YQHUbTky0BzLR669cPJomUDFea7atfl+wy558jjmjTianmLHxeefE/yptwCQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/1cxpbpqir0lxdpqyz3wscbp68bz3dxay-firewall-start
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/02r5ca428sal2ib4hjx360hxdcvnkyfwbsijb7ml9xsz4z8rnk1r.nar.zst
+Compression: zstd
+FileHash: sha256:02r5ca428sal2ib4hjx360hxdcvnkyfwbsijb7ml9xsz4z8rnk1r
+FileSize: 1490
+NarHash: sha256:1zd1a1wpgs6vqslh7n3zp42vzgqs8vkg146frzlz7448235is3sn
+NarSize: 4776
+References: idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15
+Deriver: gfql69hm6v42w3x71ainzzjyvw7v4z91-firewall-start.drv
+Sig: korri-cache-ci-1:4yICXzR9aXm2R3lj2gfN8QQbauDuOeow4ycRhPuhyCfLQj9rKDgelrd77YDqoDmZ1bsraFhGTRTHQ4psZWFkAg==

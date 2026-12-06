@@ -1,0 +1,10 @@
+StorePath: /nix/store/2zz6cc0bxfvba6ll49kd8y29wpfqq24x-korrid-rgds-host.toml
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4513/1625mbw8nym4fgwbql0vwkn8dbird9pxwmzqrzr4x7c8jgc2v5an.nar.zst
+Compression: zstd
+FileHash: sha256:1625mbw8nym4fgwbql0vwkn8dbird9pxwmzqrzr4x7c8jgc2v5an
+FileSize: 421
+NarHash: sha256:0vylg9ifvndfidjnr19940q276nf10qy2bl0j8714yx5bl121rq1
+NarSize: 552
+References: fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84
+Deriver: 985vhdnapcg43rxhrlk0y505n8ayr4sd-korrid-rgds-host.toml.drv
+Sig: korri-cache-ci-1:81Ip84qWrNvyC0cy/s0hlRL8YxThpldhCDiaJcQ5WTOQck4cgizHeYLT0A2fEcWK6KsRoyc88wzRv86DaWgYDw==
