@@ -1,0 +1,10 @@
+StorePath: /nix/store/kvw1c15idcdxhlqdff216778a2pbll6m-user-units
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4533/0jyzr13jcwv2cirfkib3wb1zndrbwkaxvafylvfjjw6jypwc9703.nar.zst
+Compression: zstd
+FileHash: sha256:0jyzr13jcwv2cirfkib3wb1zndrbwkaxvafylvfjjw6jypwc9703
+FileSize: 2221
+NarHash: sha256:1xq1y2xxsz9hcg9xziq8yxjb40nf4imcdrdr74njk19ldsax8kja
+NarSize: 19008
+References: 1x0m9qa6q40wfkjbqngz474zm90xgcz5-unit-dbus.service 4cmkb9lpybw0yqy174k6pay6vma7rdr7-unit-pipewire.service 6f609vwp3l29kfxdxarv7jzxjnmbq870-unit-pipewire.socket 74nwha75zb6m4ks3g9ahkwj0jjxjqxwa-pipewire-1.6.8 bf6bbs0xcm7bzf51bfifn3yc1ci2nnyr-unit-systemd-tmpfiles-clean.timer bycbbp6j7k4040ay1538d4h4favdy2x6-unit-wireplumber.service ckbn7np0lnq3rlp657q3mp5h2d59pz90-unit-pipewire-pulse.socket fbmipfz8jk7j1r31y4wskk5rgjd73ps8-unit-pipewire-pulse.service kik5qyy1h61vkhamvi53l0iw18zfp4gh-dbus-1.16.2 m0wqhzwb2mvdj4zdh5iic4dv15pz2dwb-unit-obex.service mm4visqzf40fds3wdydsf6lldq9p9i5m-unit-dbus.socket n8myjgz5kypirf7d8zyrhm00fvpbn23n-unit-nixos-fake-graphical-session.target p41v5b4m4zp5zxqiv6p72jrbq6yh887b-unit-systemd-tmpfiles-setup.service sxl781hkxg725b9cmwzgcvmq4fv4hnvp-bluez-5.87 v3z0q454dka57g1niqzn533sz63gppnr-unit-filter-chain.service v5v21yi01lvanrsj8ilraxncvzffdsg7-wireplumber-0.5.17 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 zb7izbhm1pzj1hpwys4xiipqi22axlgp-unit-nixos-activation.service
+Deriver: hvlxv0jbxrl91fqz5yclc8miqh6a802x-user-units.drv
+Sig: korri-cache-ci-1:+c0AKHrm5ms0QSUMSd7gYCBVQ53D5/Ob8PDyhSIIQj4ly2s2ZWl83I9Uez2MUkIVgaO+d7qLgzbs9egRvslwCA==
