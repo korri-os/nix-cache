@@ -1,0 +1,10 @@
+StorePath: /nix/store/smi5fwmp05bx7qjqz6km6xi1fwzm3aik-X-Restart-Triggers-polkit
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4611/1rva6kzlqvflih1yiak0g9liglbx021sxri07pm5b75aalhan0bg.nar.zst
+Compression: zstd
+FileHash: sha256:1rva6kzlqvflih1yiak0g9liglbx021sxri07pm5b75aalhan0bg
+FileSize: 136
+NarHash: sha256:1g66zgwzq4kivrxhp9klnycy6immv88vxm2cii6lm6lsd7c75c8n
+NarSize: 168
+References: bmasr97s3xz2x42hajmg5j80ad3dnwmf-system-path
+Deriver: ykax2khkybdqd9xjfxiy9y1xhk23dqws-X-Restart-Triggers-polkit.drv
+Sig: korri-cache-ci-1:Bdp7sqU4JLKy78UQoLfrCIUHTk0urGv3VPMQF+qTQCFQZjv1wn+ilMTwdi6yFjNbyBgXULPZ27JPMPOJi+SgBA==
