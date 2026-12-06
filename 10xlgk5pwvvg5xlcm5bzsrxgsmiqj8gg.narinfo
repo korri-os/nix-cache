@@ -1,0 +1,10 @@
+StorePath: /nix/store/10xlgk5pwvvg5xlcm5bzsrxgsmiqj8gg-unit-dbus.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4537/072frgz5fwwynb5hn45fgnl1g24hzp6dcikhlmdl24d7rgd5b39l.nar.zst
+Compression: zstd
+FileHash: sha256:072frgz5fwwynb5hn45fgnl1g24hzp6dcikhlmdl24d7rgd5b39l
+FileSize: 604
+NarHash: sha256:08r5317slixx5s2nava7dn1lgii5qr77aqc82r5sxrvyy3l55iph
+NarSize: 1280
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 pywmzawlja5r4c3q2ga5rsbibq4q930x-X-Restart-Triggers-dbus x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 5xlgwjkz8s2hka6rvcfp9qb9vk6pzj84-unit-dbus.service.drv
+Sig: korri-cache-ci-1:H/WeYmCiNGKiChRlTBSJfC2xrGhZI5jlV9C6ICWLeu7jAdS0vq5k1DaUV55Yhmmm2SaheNTk/iwERPpBd7cSDA==
