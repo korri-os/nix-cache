@@ -1,0 +1,10 @@
+StorePath: /nix/store/32s1yvrbih53zvc0ancjzm65bwzb781g-unit-korri-input-seat-receiver.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1lrbfw1a1jlzd3wxgrard93zkh2m7r5vrrdlm7567wsh6vvmii6a.nar.zst
+Compression: zstd
+FileHash: sha256:1lrbfw1a1jlzd3wxgrard93zkh2m7r5vrrdlm7567wsh6vvmii6a
+FileSize: 1254
+NarHash: sha256:0ffb6kl6yszs7d7xfk91ab1v6csfnz7dm78sl75hw6c6jz219qvz
+NarSize: 2544
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: p1p3x85dpyk6l901lrmmpg218g92pfpi-unit-korri-input-seat-receiver.service.drv
+Sig: korri-cache-ci-1:+LtW6hn0c09+07nCWDFHo0KFHttVO3j/nYxab78L6VAnHboDHJ4UqEt7sggfJ99EzHPgfuThKInhfumVa5ivCw==

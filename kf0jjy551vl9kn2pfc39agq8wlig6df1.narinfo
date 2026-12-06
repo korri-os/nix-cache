@@ -1,0 +1,10 @@
+StorePath: /nix/store/kf0jjy551vl9kn2pfc39agq8wlig6df1-unit-systemd-udev-trigger.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0ap9paymzzbi8hpzv0dbffagbsyq6ssxzsbcmyb06hi5gn9wbp6k.nar.zst
+Compression: zstd
+FileHash: sha256:0ap9paymzzbi8hpzv0dbffagbsyq6ssxzsbcmyb06hi5gn9wbp6k
+FileSize: 736
+NarHash: sha256:0f2svmyb7naby0j2nqjqvz3mph5vdzww0gck2bjd16lpfl1f7n6r
+NarSize: 1520
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 bqs3bl36viszfac3wzlm4zk6iifpbbh5-korri-udev-coldplug c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 pq9l1kicxrws76s6im423jimzchvnxwn-korri-udev-coldplug-modules x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: f1wd7255v7y3v3gdb0hqg1k8ixh2vryj-unit-systemd-udev-trigger.service.drv
+Sig: korri-cache-ci-1:XdZWHCTHNSOTn59Ng+RWm9FgCoaX7Y7zYgUZjBrSgqQIy4BxT2QuN+lF7E5YfWZqs8XlzI0mxo3Q9EfhaPiFBA==

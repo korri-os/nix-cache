@@ -1,0 +1,10 @@
+StorePath: /nix/store/qpxwn79x01mrj1rm4r5bjkxib2s3i6rg-unit-plymouth-quit-wait.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0cmcp2lpzshcdhk10cndsff8wwl4mr3kfils5kk9848g3h872213.nar.zst
+Compression: zstd
+FileHash: sha256:0cmcp2lpzshcdhk10cndsff8wwl4mr3kfils5kk9848g3h872213
+FileSize: 635
+NarHash: sha256:0vb24my5mcb9nl239cjvazjh16hsh5mxbjf7vprf73arxik1r2wc
+NarSize: 1336
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: szf3ryhw4maka46inv6kal6w86sskbzr-unit-plymouth-quit-wait.service.drv
+Sig: korri-cache-ci-1:lzuzC4We0OZyhDUIp9jn6dQX/+aEFqOz5eLcECRwP7SLhP/P07s96UE39iPgB37fw+fz+rfcT3LbiSWrXJ9gAA==

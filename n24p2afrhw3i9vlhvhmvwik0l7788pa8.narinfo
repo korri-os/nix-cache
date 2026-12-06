@@ -1,0 +1,10 @@
+StorePath: /nix/store/n24p2afrhw3i9vlhvhmvwik0l7788pa8-unit-nix-daemon.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0i6r51agwfdcmgh1q3rg60h96fkb0373mb20sgssyqnl09ci1ymh.nar.zst
+Compression: zstd
+FileHash: sha256:0i6r51agwfdcmgh1q3rg60h96fkb0373mb20sgssyqnl09ci1ymh
+FileSize: 867
+NarHash: sha256:1xdwwrsc0iyavncpjshnmjhkfix09jfrs1ggpxcx5qvp2zcsg8kb
+NarSize: 1848
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 7h448g0zskjqw9ibw2my3zg1qj46yali-X-Restart-Triggers-nix-daemon c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 cmhgskz37ajzcdmr5qqadd6j7z0ig6jg-nss-cacert-3.126 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c lz2w1as1p0c2lajnvy2iif1i3vqh189a-nix-2.34.8 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 pwjdq2w7wgx2z2y8hxpbdmc2diwxd60m-openssh-10.5p1 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 98gzkx2bps45bwx5jkbyszd1w0wkjrfz-unit-nix-daemon.service.drv
+Sig: korri-cache-ci-1:E6mxu2z3XQ2i/tBYBiS6rd9/hpLpy/d/iBpxw+SeoQKRgl804pzFbv0vlmzPxLYLlFkiEUR8G723WgX2cWn3Bw==

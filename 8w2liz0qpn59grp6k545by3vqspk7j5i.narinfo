@@ -1,0 +1,10 @@
+StorePath: /nix/store/8w2liz0qpn59grp6k545by3vqspk7j5i-unit-NetworkManager-wait-online.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0vlkjj0qcgzp6wapa2xazdwra9b81llxg1c5qrllizjgnfd1z0hq.nar.zst
+Compression: zstd
+FileHash: sha256:0vlkjj0qcgzp6wapa2xazdwra9b81llxg1c5qrllizjgnfd1z0hq
+FileSize: 642
+NarHash: sha256:0l8whpir115wdk5q7vfmrd8w0sjf5mkdnabb00q4idmqmindv1cn
+NarSize: 1352
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: d4bkjxig26r45l9fbafk4xh0kz655b32-unit-NetworkManager-wait-online.service.drv
+Sig: korri-cache-ci-1:y3ShI4lqTSHBhm66xGFj5hmepVM9mQtXo0Y6qVgL0qIvNiFstTFeysabFNux7QEMiWh/9tcfQsYRxUr+TRY8BQ==

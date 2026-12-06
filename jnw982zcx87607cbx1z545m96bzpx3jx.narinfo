@@ -1,0 +1,10 @@
+StorePath: /nix/store/jnw982zcx87607cbx1z545m96bzpx3jx-unit-systemd-sysctl.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0srfvgd7lcgwngpwkz8m7r4z6dnniczjn90gybdjknfsndc14idx.nar.zst
+Compression: zstd
+FileHash: sha256:0srfvgd7lcgwngpwkz8m7r4z6dnniczjn90gybdjknfsndc14idx
+FileSize: 673
+NarHash: sha256:1gbkiw3mfhg939lwpnsbzgx358adzlw6y3pwv513hgykfzdf95g3
+NarSize: 1424
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 v3v23h6jkmb4q3alfvdj78djrp64cwk4-X-Restart-Triggers-systemd-sysctl x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 6sp1mg2xqk4wmxflhmbir4lbl7v8xk1d-unit-systemd-sysctl.service.drv
+Sig: korri-cache-ci-1:v41QJVc9PifPmzb9CISrDK9QlL+wfCXr85DgA0IJguRDVOCanEBIrqRFLNgUwyhjxKv8V4cSvRlqTSe0bVUhCQ==

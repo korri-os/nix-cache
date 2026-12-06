@@ -1,0 +1,10 @@
+StorePath: /nix/store/9kgi57df7vfp6jkb8s15z9svr3g89p7i-unit-korri-display-idle.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/15hfvily13wcdc62kr7v688a4fshpv1gc3vbysl6sia1qa4qq90p.nar.zst
+Compression: zstd
+FileHash: sha256:15hfvily13wcdc62kr7v688a4fshpv1gc3vbysl6sia1qa4qq90p
+FileSize: 886
+NarHash: sha256:163wmaglwqjkqid2bi89y0rmgpmrh6aa1lyqq475nz7838f7yik8
+NarSize: 1760
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0 z35pgc3gqscz7awdvad7jgf882s3llwl-korri-display-idle
+Deriver: hrsdp3bilhl16bk1cbn3k6c1di3vm103-unit-korri-display-idle.service.drv
+Sig: korri-cache-ci-1:EQ6231kLNYE88dwtgkaxR+RuM0sqZiV9ZoccJANRu7csgMxz1GtMCmRUGtGghy6xc2DQls7nv9S7szDjeMldAA==

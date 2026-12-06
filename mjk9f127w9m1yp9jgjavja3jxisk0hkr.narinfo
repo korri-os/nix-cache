@@ -1,0 +1,10 @@
+StorePath: /nix/store/mjk9f127w9m1yp9jgjavja3jxisk0hkr-hwdb.bin
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1r788qjzrjdz25fj0rq6wjar8azw2ija8q1khx1cdrg33mbhd32w.nar.zst
+Compression: zstd
+FileHash: sha256:1r788qjzrjdz25fj0rq6wjar8azw2ija8q1khx1cdrg33mbhd32w
+FileSize: 2340523
+NarHash: sha256:0yy456yla3lc8wxrcka6m8xzvjfd9s6by8j1sgniwmq8glimd7zy
+NarSize: 13735336
+References: 
+Deriver: x3q2l7bn2mx5h720plcb99bj2vzb6y0y-hwdb.bin.drv
+Sig: korri-cache-ci-1:3nDWl5j4DbnluF4nLTmtvgLYrcPhI8Hz8bxk7542Hrpzw/KwvIas05qYoRl388Noscsv4tP7vYjhxtOKKC8bDg==

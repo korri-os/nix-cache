@@ -1,0 +1,10 @@
+StorePath: /nix/store/06xyi0ghjmxz05hirjn8r4xm9b9cip0n-unit-plymouth-quit.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1ww2b33craa262f7rirfq94yckxnlh9gwxqdpb804mjw2g5a2icy.nar.zst
+Compression: zstd
+FileHash: sha256:1ww2b33craa262f7rirfq94yckxnlh9gwxqdpb804mjw2g5a2icy
+FileSize: 699
+NarHash: sha256:1bxwb2b90rw0nhsvpc6s47049mrzq62fgyd8yfxmc2ihvc6k8k4z
+NarSize: 1448
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 hdjg1cgqcrs57x2rng7jkk0l94xf8i4y-plymouth-26.134.222 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: cyc1ymswam23gcik9c6qhin5fbdkbhf9-unit-plymouth-quit.service.drv
+Sig: korri-cache-ci-1:ZOZjOR9uNxloaH/rPYlJnePjJc0VW7IKej2e7vhkjjTh6TUHEjZSsH8g7X37KtpUW1+D0Z6fYRSRO4pES6a1AA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/98jfialf2sn84schxmmjpc03cbr546z5-unit-prepare-kexec.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0arzb3v60bzn95fxly38lwn79lizpzv8d2x63xaf3x7a8jpqnjda.nar.zst
+Compression: zstd
+FileHash: sha256:0arzb3v60bzn95fxly38lwn79lizpzv8d2x63xaf3x7a8jpqnjda
+FileSize: 787
+NarHash: sha256:1gwwplbcv5v4267i2f81zkdlryvxbfg9bsvrl5lrb7l0dgpx22kk
+NarSize: 1672
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c mck3qpaw96k5fgpmadizpgz50ypn54yf-kexec-tools-2.0.32 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 vpyzq9l91czyjckdgdvydbw0qcr99hd8-unit-script-prepare-kexec-start x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: i1862653279j6cvx4hc8xc18p80fndhq-unit-prepare-kexec.service.drv
+Sig: korri-cache-ci-1:sqQUagKaSMTretaiUfrVi7Gfqqx8NIQDtlnC2UocWpry12U7G21415OtBBqyq7BOzkTQTDrWkcHNdrzU1vg4Bg==

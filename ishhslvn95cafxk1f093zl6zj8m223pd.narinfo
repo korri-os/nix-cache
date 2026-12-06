@@ -1,0 +1,10 @@
+StorePath: /nix/store/ishhslvn95cafxk1f093zl6zj8m223pd-unit-logrotate-checkconf.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1x4csjf0sp2bn3zzn4nbwbp4c6g4sc7w0kimsaxd3pq3vn6rhasm.nar.zst
+Compression: zstd
+FileHash: sha256:1x4csjf0sp2bn3zzn4nbwbp4c6g4sc7w0kimsaxd3pq3vn6rhasm
+FileSize: 762
+NarHash: sha256:166019yvnikj3kiw4q952idb6jnj8msclhxjicvjbp716dy3i85a
+NarSize: 1528
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 626d88rx1xzrhcqp02zvlf061idyim8y-logrotate-3.22.0 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: z22r0qvqzlalkb82vzsw0zm2fcrbp1p3-unit-logrotate-checkconf.service.drv
+Sig: korri-cache-ci-1:bBxxLI1+IuJ6k40X6YbLvWYrB2Z+M+Um3N2o2q1LijvfUIKG3R4a3EgafuE3mwTp3VBCDjMbsocC1MTkjFylBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/iy3dz50l5xpqi0yj57wyyppilvqavwsg-unit-korri-compositor.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/033lx1qrgs3af4gx1813lk2bgdmlx62mf435ij5c3w95lic73q34.nar.zst
+Compression: zstd
+FileHash: sha256:033lx1qrgs3af4gx1813lk2bgdmlx62mf435ij5c3w95lic73q34
+FileSize: 1817
+NarHash: sha256:0fixnydsk68ws4drwkk5cfflj95j8bpsk1qzr35v7qxnhxw4b8kv
+NarSize: 4240
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 5hndjrc03w5ln4ji9yzhiyl998n2agvy-korri-wait-for-render-device bl03byg3m8md700gdjdff40cqqbmb3f3-korri-wait-for-compositor c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 gwh8k3z08hx2dpcv7875yk8z38xb98wf-sway-1.12 gx93xx5n8nbbnqhfqpskkr3xc3zc11dj-korri-publish-wayland-socket hr34af2k5nlz3y1k6pb26zhzs36f9rrz-korri-sway.conf i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c i8ssq9sh0hl7q7pdcydhl2937nsmzsxj-korri-resolve-drm-device kik5qyy1h61vkhamvi53l0iw18zfp4gh-dbus-1.16.2 p6s91vq6xsrqca1p3hldzl4pfqibrkfr-xwayland-24.1.13 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 qzz0x1jad1g3yyrvrf6phsjcf4qincp7-korri-clean-compositor-sockets x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 2a93yfxckn2iliwf11sqprkw546rykdy-unit-korri-compositor.service.drv
+Sig: korri-cache-ci-1:R/yiTqKABfD1G+vTMXpasGw5zeerZOEzkjQ3D+mveMn/v7Db8SxroB5FHzXLUuPttKwLzY7LRtbrD9qUB3jNCw==

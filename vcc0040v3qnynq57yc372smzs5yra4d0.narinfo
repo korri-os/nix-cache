@@ -1,0 +1,10 @@
+StorePath: /nix/store/vcc0040v3qnynq57yc372smzs5yra4d0-unit-systemd-journald-.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/139bf688zxcn8gncrc1lim9kib89zkqz9qzzjiyvyhpdr2a5nma9.nar.zst
+Compression: zstd
+FileHash: sha256:139bf688zxcn8gncrc1lim9kib89zkqz9qzzjiyvyhpdr2a5nma9
+FileSize: 671
+NarHash: sha256:1a2y519s6261ydl022pazsykn5y6ryjffkmkqhcjvhsfs6p2cdy0
+NarSize: 1424
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 5zlkkm61qj5gl8srv0j91pmvj72cvddc-X-Restart-Triggers-systemd-journald- c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: bf108p196xwkq06kg3y862hhaaqw7cpw-unit-systemd-journald-.service.drv
+Sig: korri-cache-ci-1:mKI7o5ZrRgFD5fAQodRBA7KnsYi0unHtQ6bCuryoESi3e8tNZalzS9YMrijRe6prilIDFDMjvZCUSEcT3QYUBw==

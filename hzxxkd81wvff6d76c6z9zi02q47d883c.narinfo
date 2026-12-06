@@ -1,0 +1,10 @@
+StorePath: /nix/store/hzxxkd81wvff6d76c6z9zi02q47d883c-unit-korri-backlight-down.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/08jzb36xk7gjy0ibvv3hnp4j82hq4hwqz4yfrdbrgbksds53v3h4.nar.zst
+Compression: zstd
+FileHash: sha256:08jzb36xk7gjy0ibvv3hnp4j82hq4hwqz4yfrdbrgbksds53v3h4
+FileSize: 881
+NarHash: sha256:0a6kf67nlk480xg9kkbzhz13lyx1xfpxjv9ypfjj8pqixjsv4f55
+NarSize: 1752
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 fplk9cif3lr34d11k1j11vpc0xcxp4a7-korri-backlight-step i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: im881nsr6fzpxgndvsih5fwij1ylyawz-unit-korri-backlight-down.service.drv
+Sig: korri-cache-ci-1:p4tYY5O7qgXJ2pPBZikG1uUXVdMK6sY462+TkjsUwJqQ1KmVm9+CCajOu5gqsaQIjFmOo232WFoNcvGRSTUzCw==

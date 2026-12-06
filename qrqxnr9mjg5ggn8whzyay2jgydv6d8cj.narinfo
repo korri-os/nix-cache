@@ -1,0 +1,10 @@
+StorePath: /nix/store/qrqxnr9mjg5ggn8whzyay2jgydv6d8cj-udev-rules
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1by2zs1fp285g4w9w80h8yj1v4a7zwml3alh3ha5jhqrgi4c2gz5.nar.zst
+Compression: zstd
+FileHash: sha256:1by2zs1fp285g4w9w80h8yj1v4a7zwml3alh3ha5jhqrgi4c2gz5
+FileSize: 37977
+NarHash: sha256:06s776y19d5ixz482l8h3x49l0my0ic97bnh6ipagc9cakr2f8gd
+NarSize: 353528
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 cr3c30rmqv2wv3h6rpb4rh3ss0y2d1j1-korri-virtual-target-acl cyibcb70hq6gjmz0g1glxgps549h692m-udev-path idnyqaaix26szkvhs1mjgi7990jajz9a-bash-5.3p15 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 vwn8xs79jf9hj1vazn2pi8nhwwmdk1dm-ethtool-7.1 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 z9nkwcylvgcrn4dvvd91jp8blv3mx38v-bash-interactive-5.3p15
+Deriver: gxzdvyq3ji2ljvwp3izdrbvzfxzsppyn-udev-rules.drv
+Sig: korri-cache-ci-1:c95ZwoPwlE0Dbie5+qwB3ZeavjhZrB8pZYMpTp9AmsCLvITbRAzdsAqgImEr1ju9q10uy/BjsmTxv8zZt4WmCg==

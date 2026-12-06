@@ -1,0 +1,10 @@
+StorePath: /nix/store/75zfdx16njzq7l4y2yzam19jq7l3naqk-unit-post-boot.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1dnqs5pjazj31wzgncxsmimsmrqjca1viingjsfbvi4jr9hwnhl3.nar.zst
+Compression: zstd
+FileHash: sha256:1dnqs5pjazj31wzgncxsmimsmrqjca1viingjsfbvi4jr9hwnhl3
+FileSize: 791
+NarHash: sha256:0x0f1krzxw8igi3kvj3vsggs2ph9yvwjdn6yassrd76nlz9lm70q
+NarSize: 1624
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c jdp1khz30lhmm3607hx45x6wk42qsxxf-unit-script-post-boot-start p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 q6hka815mzl8q1hx0j6flcqn1ijgfi45-unit-script-post-boot-pre-stop x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: fqb3jkyj4ai13dp047s16yv5gpiwnz5i-unit-post-boot.service.drv
+Sig: korri-cache-ci-1:ubpOgNcs6IpNLMzcjmRIE7GCLfFKNjxZ2N37jL+oahB+9UvBKLVicORJGz+wUVzWViGB5bEWKSMMP8HUnlRqAA==

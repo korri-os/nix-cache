@@ -1,0 +1,10 @@
+StorePath: /nix/store/zlxx0jm842xq0mnsykx8m2w768rb7lr4-unit-nscd.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0a67md1l73ng11xsxaqdhx415qdlzz5xd6ix1jy3a98n7yscagj8.nar.zst
+Compression: zstd
+FileHash: sha256:0a67md1l73ng11xsxaqdhx415qdlzz5xd6ix1jy3a98n7yscagj8
+FileSize: 924
+NarHash: sha256:0bbl2b52i99b3nad4i120jwxvxym9c9949cd18867hyvmsy5ys7v
+NarSize: 1880
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p4zy11b4cp9m2imkaaq473n4zpdpx5y2-nsncd-1.5.3 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: k1yr3ml27jss18jaqxxrgf4xy9sys0rh-unit-nscd.service.drv
+Sig: korri-cache-ci-1:v1Qx2H/jrQ87205p6zAQDKq8vBwTYy/E3whvM/OPRODSKey6C0yRYPbOxk+vJOq33sBz4DoLX+0H6Lh0qz0aDA==

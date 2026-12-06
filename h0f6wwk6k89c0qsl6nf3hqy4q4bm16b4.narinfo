@@ -1,0 +1,10 @@
+StorePath: /nix/store/h0f6wwk6k89c0qsl6nf3hqy4q4bm16b4-unit-plymouth-kexec.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/01pvnk0l5y5pj9bkz8ilyf510cl1r89rq3sshslnfk73s04pga8y.nar.zst
+Compression: zstd
+FileHash: sha256:01pvnk0l5y5pj9bkz8ilyf510cl1r89rq3sshslnfk73s04pga8y
+FileSize: 628
+NarHash: sha256:0gmw51xapmhsghxfbmj3q1gcsqin3irc0xlzsbvwn55kwhr1p0mh
+NarSize: 1320
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 5ffp2zf4zwlnr0pwhppha3321pdgccrd-unit-plymouth-kexec.service.drv
+Sig: korri-cache-ci-1:EvL7JYbS7HbIV1WthWV6yr7LczTALtys3UnH7tTFJc9wFZ9aIDw7tRaM/JGyUEUFdZ9gbkzFalD78xS9UdXjDg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/q54kdd7fjshwfd8alaybj4722i8x07ha-unit-generate-shutdown-ramfs.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0xm5qd82mmgxhrqxiy7kdgwad1mgf48v9s4w4k74cli5v4smjns7.nar.zst
+Compression: zstd
+FileHash: sha256:0xm5qd82mmgxhrqxiy7kdgwad1mgf48v9s4w4k74cli5v4smjns7
+FileSize: 957
+NarHash: sha256:13cxzg527phijxr2wgnkkn55hizmhsj7fk69gwmw6ib8s39jkgyh
+NarSize: 1976
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 7gmxm8ikban7dpf46wjvhba4qm2aha84-shutdown-ramfs-contents.json c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c k2wq7423yv9yzs2qc62nc58m8b4dq2wr-make-initrd-ng-0.1.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: cgl886k0lyd393ra2jmrrs8j2dsf3r8w-unit-generate-shutdown-ramfs.service.drv
+Sig: korri-cache-ci-1:4F5H5aYncCpGPRpyckc+qcvYvx1szJseRgVtJ8AnAQ8lpzrWjQ25Lqn4qUKwbBkQqvnufkQ493GMPJDCqn7lAg==

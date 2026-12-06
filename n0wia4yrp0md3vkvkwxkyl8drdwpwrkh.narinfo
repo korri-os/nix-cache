@@ -1,0 +1,10 @@
+StorePath: /nix/store/n0wia4yrp0md3vkvkwxkyl8drdwpwrkh-unit-suid-sgid-wrappers.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/13nvl6idxqx2ymwba5yp11c61llc74n9sqpcihkfvzw9ip1iw6vy.nar.zst
+Compression: zstd
+FileHash: sha256:13nvl6idxqx2ymwba5yp11c61llc74n9sqpcihkfvzw9ip1iw6vy
+FileSize: 837
+NarHash: sha256:1l7mfb9mkplanzhbh4yhwi8lgb095iip612mb6sgcdffvjviq746
+NarSize: 1712
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 9zw9h77pd7kcvfcvkjy5mrllnaar177d-unit-script-suid-sgid-wrappers-start c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: b86n566j0jzq10bm3pf75k4sdii6lkdz-unit-suid-sgid-wrappers.service.drv
+Sig: korri-cache-ci-1:iL+a3KPL3oUzSRIS64sH8GNLMtNZvg9Tw2KGbePp6iM8xLiS73uez9t7Zh5c23WxB1X2ojwrCDd7V7MH3TlzAg==

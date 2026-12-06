@@ -1,0 +1,10 @@
+StorePath: /nix/store/fk2ajyjd9320r7kiq58n36f61m7v2gkm-unit-rtkit-daemon.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/075h3qp30wp6xsyqkhif3mmwi9dn0gr7xhbkc65b3qw2pz0mj052.nar.zst
+Compression: zstd
+FileHash: sha256:075h3qp30wp6xsyqkhif3mmwi9dn0gr7xhbkc65b3qw2pz0mj052
+FileSize: 964
+NarHash: sha256:1i5d4ac6n93091154iwkfmj9mx8nkxz6snhj4infki1p8yjx8k0m
+NarSize: 1968
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 7sz8g3giks4f6d659dgr5jybs7a2skrk-rtkit-0.14 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: r00m5lc41jqbhnwyz8zrkgfm4is8cmiv-unit-rtkit-daemon.service.drv
+Sig: korri-cache-ci-1:49NVXviNF9ceHqCu1n1Lz2uf/T7n6r2a44wqyIG/5mEt1Eb7qfzgG9jpEES4IqOF8zKvzM83nSRd+TuftTL5Cw==

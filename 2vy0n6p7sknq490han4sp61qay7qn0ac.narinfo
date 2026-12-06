@@ -1,0 +1,10 @@
+StorePath: /nix/store/2vy0n6p7sknq490han4sp61qay7qn0ac-unit-firewall.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/1j1mmfg6j1q48akla6wm3v8dwnvk34xr6wfz426y1jr66g69nrxb.nar.zst
+Compression: zstd
+FileHash: sha256:1j1mmfg6j1q48akla6wm3v8dwnvk34xr6wfz426y1jr66g69nrxb
+FileSize: 976
+NarHash: sha256:0ina35ha1ghapmix76q4gli0c7z8jp5wis45h27vzz59mq7icmgm
+NarSize: 2024
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 2gl1g8549r89ah0n4r69bw4yga2wigcq-iptables-1.8.13 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 4ckdmjfh29k4fzmx1rdbvybbazjqn77j-firewall-start c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 vzy9wmd2kmc9bj5wl27rwzqhvyarh7ck-firewall-reload x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0 y0p7nvl2myjlic3pd0xfm6hfls3aiy0h-firewall-stop
+Deriver: m3h4znp1k6fsi0mr5qgacmf5hmq1wbkl-unit-firewall.service.drv
+Sig: korri-cache-ci-1:aYHxqUqI4K5KltTQ9TCzi64x6j/o11pjVm1EyHw9sBSv3xLWuYeCgtsLAZeR4QjXiHTiqGz3H/0ONiVRiu8aDA==

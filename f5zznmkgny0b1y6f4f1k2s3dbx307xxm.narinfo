@@ -1,0 +1,10 @@
+StorePath: /nix/store/f5zznmkgny0b1y6f4f1k2s3dbx307xxm-unit-plymouth-reboot.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0fcjh2m936q8wckmwzq2hja17w6b0fb5r5sb031cnavx5s4kfkjp.nar.zst
+Compression: zstd
+FileHash: sha256:0fcjh2m936q8wckmwzq2hja17w6b0fb5r5sb031cnavx5s4kfkjp
+FileSize: 632
+NarHash: sha256:10lpn5f97cnqnq0f3awnkdkmcz04ggd1wgv2b2pfjmav11y3w7zl
+NarSize: 1328
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: kfdmb78xc6jxacnj3rkm948a9cy5pl97-unit-plymouth-reboot.service.drv
+Sig: korri-cache-ci-1:h78HCaBVbd196qexS0LfsTVO9ryhJvyX1oFawPGdKm2YU673wCzegOGVvT7aYo44LPdA2bz73MtmDDVJXtLKCw==

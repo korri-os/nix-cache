@@ -1,0 +1,10 @@
+StorePath: /nix/store/ighvpgqf3yc3iavizmjp3z1s41rga76q-unit-systemd-update-utmp.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4515/0fhrvj7qxhy4vkjnhgvrlhwp8s6hn5a89b1r0qx7mww7z4g8g027.nar.zst
+Compression: zstd
+FileHash: sha256:0fhrvj7qxhy4vkjnhgvrlhwp8s6hn5a89b1r0qx7mww7z4g8g027
+FileSize: 643
+NarHash: sha256:1i3ij69glbggs0d1r70h5wnq4z0bfzcfqrynyfrqnsxggp9a3rvk
+NarSize: 1320
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 c0dxfpyx3wqibfipmghpay1rqmni05m6-alsa-ucm-conf-1.2.16.1 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: x08vf6ks99gp29mx9p3aawh4m4yqi1lr-unit-systemd-update-utmp.service.drv
+Sig: korri-cache-ci-1:YK0zhTcDdSjX9J9QqL/6vx6S/1j/xXxf4RqKSKo9bHjCWlqigfTrHLaZoUVvSvf/2EXhbE3IqiERuCJKY6zDAA==
