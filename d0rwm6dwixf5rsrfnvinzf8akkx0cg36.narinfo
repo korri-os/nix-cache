@@ -1,0 +1,10 @@
+StorePath: /nix/store/d0rwm6dwixf5rsrfnvinzf8akkx0cg36-unit-korri-bundle-selector.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4517/13sny8hlrd7qkgys0nfh2w0q9adgrpr9nj6b3piyrsmqyn0dazcz.nar.zst
+Compression: zstd
+FileHash: sha256:13sny8hlrd7qkgys0nfh2w0q9adgrpr9nj6b3piyrsmqyn0dazcz
+FileSize: 823
+NarHash: sha256:1i15ps8j2549gkyxajnap86sb0da79arx789vwkflgqrcaz9af7l
+NarSize: 1704
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 s390yxszvpz9ycsc99b50sjmf8ysmhcf-korri-bundle-0.0.0 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 3wxfirq15s9hi6v5zshxajyy5457d0j2-unit-korri-bundle-selector.service.drv
+Sig: korri-cache-ci-1:ibpr+XfO4EMhEIYkipZ80i3uI2mfVsZ29ZN+Rs26Y9ubw0nqhAbpHmQL+xjZwdY8JtY2F+GD/p9uoRM9LCCzDQ==

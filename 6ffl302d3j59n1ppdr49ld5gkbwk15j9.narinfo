@@ -1,0 +1,10 @@
+StorePath: /nix/store/6ffl302d3j59n1ppdr49ld5gkbwk15j9-unit-korri-plugin-host.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4517/1kyhx8hkp9d412g3ri5f6mv2hysxpwxvcsw0v7bbs0rnd7rjc5j4.nar.zst
+Compression: zstd
+FileHash: sha256:1kyhx8hkp9d412g3ri5f6mv2hysxpwxvcsw0v7bbs0rnd7rjc5j4
+FileSize: 969
+NarHash: sha256:1lryd7kfl4k7mgk5lb9qwrl197mgj9ib28n2313c4y0qajjdv90p
+NarSize: 2016
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 6n6b35s3k1xk3sp04mqdy55366rl03pd-X-Restart-Triggers-korri-plugin-host a33zi108j3rg4cccbhzlalpwga787y6c-korri-plugin-host-0.0.0 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: idi3y340m9gq2b76jk0zlw62745r1l8r-unit-korri-plugin-host.service.drv
+Sig: korri-cache-ci-1:MhuCBJcMinrqgGvjbyEFdQv+NEX3KmBEiWBMw+s9NjALvzGjGrrjyC15Wb25qmIq2KrrBia5n17XhRaHeWY0CQ==
