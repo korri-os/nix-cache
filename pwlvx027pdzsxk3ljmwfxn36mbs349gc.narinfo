@@ -1,0 +1,10 @@
+StorePath: /nix/store/pwlvx027pdzsxk3ljmwfxn36mbs349gc-cargo-package-binary-merge-0.1.2
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/10za9551i7z9pchwycgq83aw8qqzg2iz5r1d8r3dz0imqkbaflfd.nar.zst
+Compression: zstd
+FileHash: sha256:10za9551i7z9pchwycgq83aw8qqzg2iz5r1d8r3dz0imqkbaflfd
+FileSize: 8982
+NarHash: sha256:1kb24rxwmm1bb9di59hni4irghp7yapk1wni17scl7akk5pbx4ga
+NarSize: 31752
+References: 
+Deriver: 9pw6ka34i0jjfk50zklm4ikgrrj37nh1-cargo-package-binary-merge-0.1.2.drv
+Sig: korri-cache-ci-1:jsPzoQlOKcQvst7ODF2scP+e6qLIsNZgrO36vj+V2sBGPKTRNnm7PLmpBkNSNrBdeEMjC9owjotY4HAdsHHeBA==

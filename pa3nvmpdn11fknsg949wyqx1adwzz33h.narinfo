@@ -1,0 +1,10 @@
+StorePath: /nix/store/pa3nvmpdn11fknsg949wyqx1adwzz33h-cargo-package-ref-cast-1.0.27
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0lmsws9019lfy61ry4mizy861cclxy3s29v36spl0xd82d4f5yv0.nar.zst
+Compression: zstd
+FileHash: sha256:0lmsws9019lfy61ry4mizy861cclxy3s29v36spl0xd82d4f5yv0
+FileSize: 16061
+NarHash: sha256:0a2pjq0ampphiw8qrq7lkafglpdiiihr49dmz7zk7nv9as9nf5gl
+NarSize: 60952
+References: 
+Deriver: j4qlbbzykxy64xy28fldjlbd5l0yz7ks-cargo-package-ref-cast-1.0.27.drv
+Sig: korri-cache-ci-1:wE6sYxKhkQZJoxp7NZmesYmuG6y31QNYymFdbOU3kN8gui7sTuM0muZnMzISnzL6mcChxB2eYvpVdfFNyjtnCQ==

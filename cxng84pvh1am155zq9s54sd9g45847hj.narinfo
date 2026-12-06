@@ -1,0 +1,10 @@
+StorePath: /nix/store/cxng84pvh1am155zq9s54sd9g45847hj-cargo-package-hmac-sha512-1.1.13
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0gkn7raywkz2c2d7wfrixddcd2xbvrs1zfqby7bqccha8n6yv115.nar.zst
+Compression: zstd
+FileHash: sha256:0gkn7raywkz2c2d7wfrixddcd2xbvrs1zfqby7bqccha8n6yv115
+FileSize: 13801
+NarHash: sha256:1faxcq4wm0bgfbdfc1gj6qca5jvnc4xrk13x5a1xghfwmlw5nwpx
+NarSize: 52304
+References: 
+Deriver: pb5nvafpw7dxhiakn6w36ar8ala9d6rs-cargo-package-hmac-sha512-1.1.13.drv
+Sig: korri-cache-ci-1:EiTDha9Al/GTuIwOuhdBL8rdZGv4KHRene88zILPb4JrbQ4nd4UxR+jSPOFM4BpLPd7H2IsTGZ25JZkjhrocBg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/hcsixf1qvhd3fhf9dw3qr0mz035icgwa-cargo-package-irpc-derive-1.0.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0h6fha83y93dv40c6hcxq084gx5m7dxb5ad8fm78cw1z7fcca8fd.nar.zst
+Compression: zstd
+FileHash: sha256:0h6fha83y93dv40c6hcxq084gx5m7dxb5ad8fm78cw1z7fcca8fd
+FileSize: 7739
+NarHash: sha256:047wzc758vv88cfnj9nxyly6s1z2sbl739r3m3cfmqsi560sgxjf
+NarSize: 28464
+References: 
+Deriver: 49ndhv6l6zmmfyjkkdfv1a4ll3q3dwdz-cargo-package-irpc-derive-1.0.0.drv
+Sig: korri-cache-ci-1:9ETrGEcOnF6QgcwoyN7vW4tkzNTM+ERlNKMle0G/xYcJp1nDAffqbnE18r6S0RdLlOjOezf/0Lhka+RCS68+BA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/kf5nhjg6x9iqz5a3dk3xf5rrjsfk923b-cargo-package-bao-tree-0.17.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0mp1k3y332kpaklbrwgr9803ddfphy118i7bgn4kn8wl4rnn9qlj.nar.zst
+Compression: zstd
+FileHash: sha256:0mp1k3y332kpaklbrwgr9803ddfphy118i7bgn4kn8wl4rnn9qlj
+FileSize: 269260
+NarHash: sha256:191kd61c6xcg4d38vqrybjzkhsqp1zm1i97q65gbicp30fhlvih3
+NarSize: 1121064
+References: 
+Deriver: iislbd24ry3dqgdpwjis5gwl52qg02m2-cargo-package-bao-tree-0.17.0.drv
+Sig: korri-cache-ci-1:uf1MtGAyFNDx4MAe3OfcTeVoFzC5wO8VyRMFgdKe0+3YhOrLiCiYXMafniMCq2Q875e2tUOl7rTXNhzkyrOWAA==

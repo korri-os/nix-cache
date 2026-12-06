@@ -1,0 +1,10 @@
+StorePath: /nix/store/qhmpp43ih8zxshx638qw2x2k3jd728zd-cargo-package-iroh-util-0.7.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1y08l3qyjk74lvlhpiir3wb21283p85xwyiirbs5clzz4gli2z2n.nar.zst
+Compression: zstd
+FileHash: sha256:1y08l3qyjk74lvlhpiir3wb21283p85xwyiirbs5clzz4gli2z2n
+FileSize: 47552
+NarHash: sha256:04wlk89g1bfn17m97xv8ihhl7mn8r862w1hx2kf3zb1g034zwx0d
+NarSize: 187328
+References: 
+Deriver: ldnajgpp3j3kxknwmy7s6ps4jrhyic6d-cargo-package-iroh-util-0.7.0.drv
+Sig: korri-cache-ci-1:BXMQ/RA5dtZBzD197IwXIaRSKbcxnSE1Ed91wY5eM80r+o5eVXHQT71BSHfOD5rWbp4zmzXIIP1aVdm3pYN3Dg==

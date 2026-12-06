@@ -1,0 +1,10 @@
+StorePath: /nix/store/y0g9vmg3fhmbsd5kcx51p75rimzs10xp-vendor-cargo-deps
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1m7kc1pqssn7lhrahpcand3r44s0mpbcnzdna6zwbcyxg3wq019q.nar.zst
+Compression: zstd
+FileHash: sha256:1m7kc1pqssn7lhrahpcand3r44s0mpbcnzdna6zwbcyxg3wq019q
+FileSize: 422
+NarHash: sha256:0wh5vgpl33c1radh878w1qz4xlg83c9569lrfhhk8ilkq1gq67zq
+NarSize: 992
+References: 1qm4g980madnfyg9x4s7sb9603ximfyw-vendor-registry y0g9vmg3fhmbsd5kcx51p75rimzs10xp-vendor-cargo-deps
+Deriver: 0znhpfrqzw1rcrj9qfq05wp3l1h4cpwh-vendor-cargo-deps.drv
+Sig: korri-cache-ci-1:cSkq/ad4q9Ru1vNd0q6r05KgYjg+E9ERTx5EEEKiJtniedz3CUQBq9PymSJEu/a1Qah79X4DwhQxQbk7TeflAA==

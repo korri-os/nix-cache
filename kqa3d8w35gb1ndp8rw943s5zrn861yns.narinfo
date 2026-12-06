@@ -1,0 +1,10 @@
+StorePath: /nix/store/kqa3d8w35gb1ndp8rw943s5zrn861yns-unit-korri-clock-governor.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0vrb7pmqx9m16g31snd5sc5b1w3934j586qdp6y9l6is4ggy9cnc.nar.zst
+Compression: zstd
+FileHash: sha256:0vrb7pmqx9m16g31snd5sc5b1w3934j586qdp6y9l6is4ggy9cnc
+FileSize: 919
+NarHash: sha256:0krvhmc2xiln52pqhprg7yxrwrgx86d5sgxdh21lnxi5zbdcizhh
+NarSize: 1784
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 v63zw10my1ddq0gbzwxcmma088h6i9aa-korri-clock-governor-loop x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: lcz1rv0q1w9w5qy1jhriz8fyjmmwq98w-unit-korri-clock-governor.service.drv
+Sig: korri-cache-ci-1:MB+nYGr6IP4W+q9QSyG3PkNyegd3KN5tRjOjCeL2gIiWImrj6+SI3Ul/xZ+OGGO6kPIsYj70il1mz/Hna92XBg==

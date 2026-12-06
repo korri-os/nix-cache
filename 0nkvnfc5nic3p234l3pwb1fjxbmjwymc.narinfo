@@ -1,0 +1,10 @@
+StorePath: /nix/store/0nkvnfc5nic3p234l3pwb1fjxbmjwymc-cargo-package-nested_enum_utils-0.2.3
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0bh4mq4n2f1hlvcdy1vbv3s8qkpmmnazxixsp5vywj3crk4khrxv.nar.zst
+Compression: zstd
+FileHash: sha256:0bh4mq4n2f1hlvcdy1vbv3s8qkpmmnazxixsp5vywj3crk4khrxv
+FileSize: 13495
+NarHash: sha256:13dbv9cm3177rmisavyjrr4jnngf9gygc3w8n0gfm50ldljkdwgk
+NarSize: 49344
+References: 
+Deriver: g9p3ajlhk4bhgax9bimc0d681k12450v-cargo-package-nested_enum_utils-0.2.3.drv
+Sig: korri-cache-ci-1:hHxXef1gmfx7ZaLcc5H6NKTod1aKeF6yRL8opoCNyePButZgbo7VkowgbPeAIbAdKMd1PCZoM0//66ci8Q3QDA==

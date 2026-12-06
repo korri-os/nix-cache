@@ -1,0 +1,10 @@
+StorePath: /nix/store/z0hpabl53p4z53dbrcxgq12a8ch41a3x-cargo-package-swarm-discovery-0.6.6
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0fkalcf7k58q29fp6bg4akfir03g3dgwz0pvyxhr1vj1sgj1cv5z.nar.zst
+Compression: zstd
+FileHash: sha256:0fkalcf7k58q29fp6bg4akfir03g3dgwz0pvyxhr1vj1sgj1cv5z
+FileSize: 46901
+NarHash: sha256:120a738cwfchp57gzcyx37ai2x4c15i6gry0njr4w9yqww3jlmid
+NarSize: 178408
+References: 
+Deriver: jwr4ds602ya2np29a1kly4rl0aaz5zpa-cargo-package-swarm-discovery-0.6.6.drv
+Sig: korri-cache-ci-1:PtjMCbF/6dOA6VIsKQuukKXtQaxwBJ5TQAlFSZ2GD4xJ8MucdYAXCfSgdteK4LeH0G4+JN1i6N0sZDQPQjmyAw==

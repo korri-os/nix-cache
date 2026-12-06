@@ -1,0 +1,10 @@
+StorePath: /nix/store/8x7059jwbs62g611a3b0r9b1zg48bwhh-cargo-package-genawaiter-macro-0.99.1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/09h6d640xz5qzxircmg235jn0h39z8cfdaqc78shiqk28cd7g5a2.nar.zst
+Compression: zstd
+FileHash: sha256:09h6d640xz5qzxircmg235jn0h39z8cfdaqc78shiqk28cd7g5a2
+FileSize: 1741
+NarHash: sha256:1say0ba2dh9adyg6jplmikzhsyc8p0gmsl81abgrcvigal56m3b2
+NarSize: 4688
+References: 
+Deriver: agixslj1qyzmdrya2sbffl6r8cpm83r0-cargo-package-genawaiter-macro-0.99.1.drv
+Sig: korri-cache-ci-1:aBx4GFIid4jTeGf3NKnynuAT8OxthHN+jaTr5y2Wd5QkmsO/pq8wwBS8XD1qqNuMedwIa1dZKMf79UfJ0eJ9Bg==

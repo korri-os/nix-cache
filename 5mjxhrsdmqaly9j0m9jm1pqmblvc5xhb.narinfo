@@ -1,0 +1,10 @@
+StorePath: /nix/store/5mjxhrsdmqaly9j0m9jm1pqmblvc5xhb-cargo-package-iroh-tickets-1.0.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/199n19wphp5fd8rryrm089l5nnhpj850gga3n13c0wijmxrmqkya.nar.zst
+Compression: zstd
+FileHash: sha256:199n19wphp5fd8rryrm089l5nnhpj850gga3n13c0wijmxrmqkya
+FileSize: 26197
+NarHash: sha256:0g1apzmklwxfjqj04c57kl246yhzv6j2jvnfk8r28dmhmxy0nram
+NarSize: 90264
+References: 
+Deriver: kfd0w7p10lm069c97vniwx3rx7haf2d5-cargo-package-iroh-tickets-1.0.0.drv
+Sig: korri-cache-ci-1:HypC/eLCmUqo7+IGW4lrYo2Je9KjF1mPCtZNOwmj7TLx7FlB6lWXzlj72sjeNCUdQNK8ob2nuZER/E2uaenwCg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/b0vyilcpal7gfjjw26wmr343b495mapc-unit-korri-inputd.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0fpdgprsd8715vihd5r6yvfwvbk884rjgkz5za1p9s62igbz6cjx.nar.zst
+Compression: zstd
+FileHash: sha256:0fpdgprsd8715vihd5r6yvfwvbk884rjgkz5za1p9s62igbz6cjx
+FileSize: 1775
+NarHash: sha256:1rxal36ac9yfr588qpc0n4fvz30xzzcblkbjcczgx19bchbc90ca
+NarSize: 4400
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 8b4bglwrxmmdbrgqhxhcy64f4zf2l6w5-sway-unwrapped-1.12 cr3c30rmqv2wv3h6rpb4rh3ss0y2d1j1-korri-virtual-target-acl fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c ms719n75yi3jmvglsi1b02y12dngm1xz-korri-inputd-0.0.0 p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 syq9y593p322566j41z6rakx8385lm8k-inputplumber-korri-resolved-0.75.2 v5v21yi01lvanrsj8ilraxncvzffdsg7-wireplumber-0.5.17 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 3xv1nc5qyrxaixh2j9xivq5750l7hk7i-unit-korri-inputd.service.drv
+Sig: korri-cache-ci-1:4I7RMw3tHDKQxZyM6CDZ8srBmQYAOJJxwNfM7S/SCs7fLG3MG2yxhRnTMxmfP129Om7X7wOgSmeeV1W04egOBQ==

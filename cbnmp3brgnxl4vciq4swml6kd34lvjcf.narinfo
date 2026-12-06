@@ -1,0 +1,10 @@
+StorePath: /nix/store/cbnmp3brgnxl4vciq4swml6kd34lvjcf-cargo-package-syn-mid-0.5.4
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0xg6ynmzj0vnlpv9ljy9ciljahnarkm4s20axxp73y076vw0rjp1.nar.zst
+Compression: zstd
+FileHash: sha256:0xg6ynmzj0vnlpv9ljy9ciljahnarkm4s20axxp73y076vw0rjp1
+FileSize: 12784
+NarHash: sha256:1arcvhqck34m67wzk2dm32iak00p4ijh6kqnqnxndqigwmciskpk
+NarSize: 46576
+References: 
+Deriver: 4ll637pg4kmb129q4x9jmmfydx73rc19-cargo-package-syn-mid-0.5.4.drv
+Sig: korri-cache-ci-1:onO0jcve/yhoqhWsF05GQad6kGgsu87fSg8BS+u8VZroZyAV9GgYU9TPHHOLNwLfDnNqnDAkIDyEGbfa3L8dAQ==

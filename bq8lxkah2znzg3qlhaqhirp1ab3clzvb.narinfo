@@ -1,0 +1,10 @@
+StorePath: /nix/store/bq8lxkah2znzg3qlhaqhirp1ab3clzvb-cargo-package-libc-0.2.191
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0lxc5ls3nhiig72irx0vipjfxw6hd7w00rcwda790zbxzr761bpz.nar.zst
+Compression: zstd
+FileHash: sha256:0lxc5ls3nhiig72irx0vipjfxw6hd7w00rcwda790zbxzr761bpz
+FileSize: 654189
+NarHash: sha256:0lf5yrk5kf1dpmig2fhhvjsbq5c53v3426q9rc5icmcjy21p8fan
+NarSize: 4724768
+References: 
+Deriver: hgwszpb465p7xzbdaalglqh5y577b53s-cargo-package-libc-0.2.191.drv
+Sig: korri-cache-ci-1:jDLtB1cGno0TKsekO0K41N7iErcJs6s4SYNvTbfoFXVwiliAlv/djszLctb7sdjkE2PY1+SC3jrMN3jAFXUQAQ==

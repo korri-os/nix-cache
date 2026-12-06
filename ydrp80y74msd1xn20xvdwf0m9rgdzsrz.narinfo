@@ -1,0 +1,10 @@
+StorePath: /nix/store/ydrp80y74msd1xn20xvdwf0m9rgdzsrz-X-Restart-Triggers-systemd-udevd
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/11hhxc8hpwhzf4ym715wgcl76q6glshp1jc0wvijcd7qyl6sq5ga.nar.zst
+Compression: zstd
+FileHash: sha256:11hhxc8hpwhzf4ym715wgcl76q6glshp1jc0wvijcd7qyl6sq5ga
+FileSize: 133
+NarHash: sha256:0lr9450g7fgl8w9j91ak4klyz3dm6j2nzj2j65vn9921dzvl4wqx
+NarSize: 168
+References: 6sfrps49k25wpfnfdvryyv55k79dyi15-udev-rules
+Deriver: 47sah0hq8cfl1p9r6inca53gdi9l9b00-X-Restart-Triggers-systemd-udevd.drv
+Sig: korri-cache-ci-1:nVoRiKfR6e+AHIWOXUBQTtYZqN8KCWWviCRz4pqx6zyPLg8CZbkioSp/wtzPFR2GRvLP30ky07CONqNVdU6/Bw==

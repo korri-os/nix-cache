@@ -1,0 +1,10 @@
+StorePath: /nix/store/jjzi1gcgv7v0a4ywk1p2r2q1sm6hjldd-cargo-package-qrcode-0.14.1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1lph5lhxyqxsxbvb9qjf2538zziq63b5rza8x4xqzp4gx204iqdb.nar.zst
+Compression: zstd
+FileHash: sha256:1lph5lhxyqxsxbvb9qjf2538zziq63b5rza8x4xqzp4gx204iqdb
+FileSize: 68512
+NarHash: sha256:0k59mx4i907nnh1n8aclcy8y6pr91nq3arw9306k62njf8y5smxb
+NarSize: 280968
+References: 
+Deriver: 1lm9fkjy8054m36g1jfdxha4zi2hh3i6-cargo-package-qrcode-0.14.1.drv
+Sig: korri-cache-ci-1:nDbSExDoVIqx1h2z8pIZreUejs+fQ0+B2IkaJ+ESrfnXlb73o8qt1D4p2IGVoh70xz4//1ZcyFVr/rSK/fglCA==

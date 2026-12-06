@@ -1,0 +1,10 @@
+StorePath: /nix/store/mqp0lvr6fjyg4gzsq22lfx37xqg7yhw5-tmpfiles.d
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0ivmj8i8pkjp5m0g2zws3j8bkmz6f3ncycmhrjj1vr4nhymqmsvz.nar.zst
+Compression: zstd
+FileHash: sha256:0ivmj8i8pkjp5m0g2zws3j8bkmz6f3ncycmhrjj1vr4nhymqmsvz
+FileSize: 790
+NarHash: sha256:1qpcjig8l0arxkxjfnwd6w9bsdjlx60l723imwai08bshlv6xdiw
+NarSize: 5328
+References: 31k3af65pni46s1dnqdry1wizcf6yr1w-lvm2-2.03.41 9585kdzamnc54cw0mw0ncbzqxmpm3i8f-networkmanager.conf bhhbf9j407j8miyb8qlwhiblfpkj70xz-nix-2.34.8 kkp0czyda7xryy1rnzyraznpdam0l019-util-linux-2.42.3-lastlog w5i6wkyxnm31g1p650l8q9f5xffp3g2h-graphics-driver.conf x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 z90prwvikb9p8qcs5maawn1fm7lld5jh-nixos-tmpfiles.d
+Deriver: 6m5ixmkxrw7wvk67c795iklx8kyif4vd-tmpfiles.d.drv
+Sig: korri-cache-ci-1:PLlcGiUDiBszIyNaxlCQnz6aTxKL9kf5Yl9yBf34fosPq90Je12AktsY9RK1g8TH/v+JfXaNKfvX5REYucS+Cw==

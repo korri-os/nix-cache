@@ -1,0 +1,10 @@
+StorePath: /nix/store/y3ghc64p54l2j6krd92q4bq54zrcmahs-etc-modprobe.d-firmware.conf
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1a6rgc36ci1dwbsa147qfc4y1j0yh8p1hsp88gkkzj2bwdsw3rqv.nar.zst
+Compression: zstd
+FileHash: sha256:1a6rgc36ci1dwbsa147qfc4y1j0yh8p1hsp88gkkzj2bwdsw3rqv
+FileSize: 159
+NarHash: sha256:05vlrsai4frmbzypnq7sf9isqn4qyg07hy50hk1n34ijclgkbbpx
+NarSize: 208
+References: h58w483zw6kd7fjl4wb7gj7zrx5lfn8m-firmware
+Deriver: 672d59rsh6zrsc164c7yw189i91wlsfp-etc-modprobe.d-firmware.conf.drv
+Sig: korri-cache-ci-1:2TcuMzTQZRHUIiYgHdpUao6HYtJSPMfZ2TJTTeWSOQxKFogEgr+DSV9xuYh3rmz4CNGoRnJft7ZaWLu2yKfaCg==

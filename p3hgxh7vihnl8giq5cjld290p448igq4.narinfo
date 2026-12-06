@@ -1,0 +1,10 @@
+StorePath: /nix/store/p3hgxh7vihnl8giq5cjld290p448igq4-cargo-package-n0-error-macros-1.0.3
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0i4rq78xsjwd5vhld3ysg2622pqy6wd7cfqlxnddr6w57ghn0ddl.nar.zst
+Compression: zstd
+FileHash: sha256:0i4rq78xsjwd5vhld3ysg2622pqy6wd7cfqlxnddr6w57ghn0ddl
+FileSize: 10039
+NarHash: sha256:1kyryip3l7v3icanrynh6f2zmqxf2a7j4a24qhsg8549n8kjsgnx
+NarSize: 39776
+References: 
+Deriver: 2pksjpmk630anrlxym5w4hr62992h59z-cargo-package-n0-error-macros-1.0.3.drv
+Sig: korri-cache-ci-1:sNlCz2nTXGGRxWuPTsfWxuiusJQmGj6Ho/BbJPV+y7j2B6XdHe6BYb9qou5fc9VVdFvfQIqC+e2SjHwpzPv3Dw==

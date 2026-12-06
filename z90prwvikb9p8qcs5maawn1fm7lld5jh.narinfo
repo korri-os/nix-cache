@@ -1,0 +1,10 @@
+StorePath: /nix/store/z90prwvikb9p8qcs5maawn1fm7lld5jh-nixos-tmpfiles.d
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0fsjaw12ij1f7l4dpbqqa3vn8b938cx1z7wqpxjaadm4f2f0qmn0.nar.zst
+Compression: zstd
+FileHash: sha256:0fsjaw12ij1f7l4dpbqqa3vn8b938cx1z7wqpxjaadm4f2f0qmn0
+FileSize: 1145
+NarHash: sha256:0jpil2ggv8fsy5vzljizfy850z5bf9dkbya8zs17ny5405wv0kgy
+NarSize: 4360
+References: qbxxccgkqi7rb6mkyq6wm80pafq3iq08-stub-ld-aarch64-unknown-linux-musl
+Deriver: d1rr6c1cq5rs2vx2srdnbvmlyindsxki-nixos-tmpfiles.d.drv
+Sig: korri-cache-ci-1:8whwzz+/Uw5Zm0gUhQHCN5cahc2VBHVk4qRa59PuZQflFoYK/yqsVXefYxEpOmijS6cZrxk8KFv5FDe5xG7MDw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/bbwirxvani51dpfsac85y2qgsvrdxd03-korrid-deps-0.0.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0sxny3a0vijx7i5s5x076dqqgd4ddqbkfnb9y62rblw4q980kpic.nar.zst
+Compression: zstd
+FileHash: sha256:0sxny3a0vijx7i5s5x076dqqgd4ddqbkfnb9y62rblw4q980kpic
+FileSize: 542370844
+NarHash: sha256:0mzn221s6iw2xqgh2j65fxx3rx0qgys6ffik525phg4qs0yi22xn
+NarSize: 546102312
+References: clwjln3ijks700izx2wfd36agd45z408-dummyBuild.rs vvkmfczh0csxx540d5djzbrp53q3ls2s-cargo-package-webpki-roots-1.0.9 wmq279pgp21w1ly2m1q7mpgw9jdn8p89-cargo-package-hyper-util-0.1.20 y0g9vmg3fhmbsd5kcx51p75rimzs10xp-vendor-cargo-deps
+Deriver: sc1gl2jqirg9r8s9h7qsyh39wa00y8qx-korrid-deps-0.0.0.drv
+Sig: korri-cache-ci-1:kQy7g4/0FnCRYuCE3PoF9vyHQPQ724t68zpTNFpWjeaIh3cMgq8/nXcoAoeXvovtw2//Jk1R7kJRQEW5nrSjAQ==

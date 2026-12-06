@@ -1,0 +1,10 @@
+StorePath: /nix/store/wabwazawrnpfkjfnxa4ady1lbdaajr25-cargo-package-reflink-copy-0.1.33
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/16m2iaa161jzg84jgwdlk838rpbczvi7rjkv7f4lk2pzzccmb93x.nar.zst
+Compression: zstd
+FileHash: sha256:16m2iaa161jzg84jgwdlk838rpbczvi7rjkv7f4lk2pzzccmb93x
+FileSize: 33804
+NarHash: sha256:0vn94vr4bcll8rr8xw2ba873sqwpwid742lmh8f7ljywbx1cznq1
+NarSize: 134576
+References: 
+Deriver: 6rwhn0ihqn89b6d8v0zargvxljgbs9hw-cargo-package-reflink-copy-0.1.33.drv
+Sig: korri-cache-ci-1:p3Hkhk5JjPkycRQcChJrBsuQtPCMv4A7TzXTQWjd9+lVdN5zjgepHI8YiUfTuUHnSOjpL764XD32eRQjgfPWCw==

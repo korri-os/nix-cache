@@ -1,0 +1,10 @@
+StorePath: /nix/store/bm2ai6xn40zhcjbw6kvhf32hyzz1vasn-unit-NetworkManager.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1453l2l87bqm7l5al4hph0hlz76gknx7fmy8s45cbhpwg15rb878.nar.zst
+Compression: zstd
+FileHash: sha256:1453l2l87bqm7l5al4hph0hlz76gknx7fmy8s45cbhpwg15rb878
+FileSize: 633
+NarHash: sha256:107aflw4xbfq5nqgjkk3793cwj1ypf2bibl8ca7xfq9w5fxvi2wh
+NarSize: 1368
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 biy9znva3zllws5xs5y63689qqnxhhlc-X-Restart-Triggers-NetworkManager fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: x98k0fnn6rxywcry9ayysi93sxgwqm7j-unit-NetworkManager.service.drv
+Sig: korri-cache-ci-1:HwypRC9SaNFqRkuzMBiB5KqByvawuFajM4alMfZS00xg5q7wv43ZONaLnfbE3HbteFuP+ZhkJ4GXZodWobnODw==

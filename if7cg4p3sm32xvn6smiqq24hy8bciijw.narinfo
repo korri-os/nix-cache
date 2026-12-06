@@ -1,0 +1,10 @@
+StorePath: /nix/store/if7cg4p3sm32xvn6smiqq24hy8bciijw-initrd-linux-aarch64-unknown-linux-gnu-7.0.2
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/11wvk29mf1za1jxz11wz61vy42h0jd2m64d76k9qpilfynq47s9z.nar.zst
+Compression: zstd
+FileHash: sha256:11wvk29mf1za1jxz11wz61vy42h0jd2m64d76k9qpilfynq47s9z
+FileSize: 16981639
+NarHash: sha256:0j3phqc735b7q2h176hwh3j8zx8dr5l1fqw1qpj49x3ssrsgy1m8
+NarSize: 16999112
+References: 
+Deriver: 8zqzkc6n1sx0dag3sxkpbvl63sjbr14s-initrd-linux-aarch64-unknown-linux-gnu-7.0.2.drv
+Sig: korri-cache-ci-1:alz9jr27ZwgjSGemCSKx3vei4BL2E9TGhsQeGph00xx2mMVapOCwgEgb81sjO5tLb8FPCMIGWuy+dbajZGAEDw==

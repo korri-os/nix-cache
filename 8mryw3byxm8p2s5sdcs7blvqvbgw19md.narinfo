@@ -1,0 +1,10 @@
+StorePath: /nix/store/8mryw3byxm8p2s5sdcs7blvqvbgw19md-cargo-package-redb-4.6.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/05d419smkisizcn3xcm6lnpb8grcrscij1jibb68dbm1h4xil1sc.nar.zst
+Compression: zstd
+FileHash: sha256:05d419smkisizcn3xcm6lnpb8grcrscij1jibb68dbm1h4xil1sc
+FileSize: 461710
+NarHash: sha256:0gfafrm2iyija6n6kbis7ycrg483ii3qxdf1vgi5ql2n96shrp16
+NarSize: 2369808
+References: 
+Deriver: 3pf5rrgvnbllxgyrydf4s90lg9lv4qf4-cargo-package-redb-4.6.0.drv
+Sig: korri-cache-ci-1:rgTxhX1Mw/wdZeTtVpDCx47DVT+Mpl4+d7jpk2z3URKldcBO5KZ5kf0PkhK2fpLqeI4rs6GM5yTEOBsMcJLuBw==

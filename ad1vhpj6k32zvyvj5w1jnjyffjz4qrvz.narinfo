@@ -1,0 +1,10 @@
+StorePath: /nix/store/ad1vhpj6k32zvyvj5w1jnjyffjz4qrvz-cargo-package-critical-section-1.2.0
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/153nd1ab9khpza43f3rac5a9qighngdvsia3066nzc4f46a0jc00.nar.zst
+Compression: zstd
+FileHash: sha256:153nd1ab9khpza43f3rac5a9qighngdvsia3066nzc4f46a0jc00
+FileSize: 20031
+NarHash: sha256:0i5ygbj3xg7xwmsnkgjb0bw2y2jyxvsmfl20c88yn9prbfajs7lh
+NarSize: 63936
+References: 
+Deriver: 10y1qdr5qis3bn3w1v4wa8yxm3gnhqvx-cargo-package-critical-section-1.2.0.drv
+Sig: korri-cache-ci-1:p68wK+FGTROKHQyRNYWHTvdsqe+Eq179fGgnJuiviaMYsHRMUpLx/OLkIcRENjxYZZgB6gymO92dWAQIRqJGAw==

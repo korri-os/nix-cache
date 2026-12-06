@@ -1,0 +1,10 @@
+StorePath: /nix/store/mvqwrl4pkilrga6zbq3iwb3qnn2chyv7-cargo-package-proc-macro-hack-0.5.20+deprecated
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/18qm555455h0ccw97c0sg90i59n87lmg97iqa2accx1a0nsdvx01.nar.zst
+Compression: zstd
+FileHash: sha256:18qm555455h0ccw97c0sg90i59n87lmg97iqa2accx1a0nsdvx01
+FileSize: 16234
+NarHash: sha256:10b2d1nqgzpk04yc89fpx29zk8dhl0jc80j9b3ls6rzg4bfy1nxf
+NarSize: 62136
+References: 
+Deriver: 3c56l9bfzc7j6c9fw0r5vfsjfzw6smlz-cargo-package-proc-macro-hack-0.5.20+deprecated.drv
+Sig: korri-cache-ci-1:ZWYZfKjD1nOeEH6NRMi5VetdJEwKS0LVOKIGDQ6EvffewghyFmeYqY1FQ5dW3/0tcRqaSFsOI4jv36UwlrSjBA==

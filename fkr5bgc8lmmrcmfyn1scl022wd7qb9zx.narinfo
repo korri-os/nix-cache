@@ -1,0 +1,10 @@
+StorePath: /nix/store/fkr5bgc8lmmrcmfyn1scl022wd7qb9zx-cargo-package-inplace-vec-builder-0.1.1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0bw3q0ygm6l4dcd7mlfayr2pxj07kyd25qpf6qq21myjb9xrxnhy.nar.zst
+Compression: zstd
+FileHash: sha256:0bw3q0ygm6l4dcd7mlfayr2pxj07kyd25qpf6qq21myjb9xrxnhy
+FileSize: 5328
+NarHash: sha256:02yy9fc8ipyrmhy8hkbvznx1ga6qykhzr012w7d58xlczlb90amh
+NarSize: 25528
+References: 
+Deriver: ycgzhd4igs1abhl4hcva30v0qcda0hh2-cargo-package-inplace-vec-builder-0.1.1.drv
+Sig: korri-cache-ci-1:NrEcmsJcV8sFJwWAIs01BmoVN/9LdXYegqbxzXtGGeSmpnQHQTecBs3R4oIIOVbacAsfx8LND4qzSScfY/TsBg==

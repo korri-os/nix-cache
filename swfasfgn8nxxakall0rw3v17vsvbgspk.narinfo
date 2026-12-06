@@ -1,0 +1,10 @@
+StorePath: /nix/store/swfasfgn8nxxakall0rw3v17vsvbgspk-cargo-package-iroh-mdns-address-lookup-0.6.1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1ikhlkbjxd4kss2z8c6bkpsyz8vdab900yf20bm831yc2cm41sk2.nar.zst
+Compression: zstd
+FileHash: sha256:1ikhlkbjxd4kss2z8c6bkpsyz8vdab900yf20bm831yc2cm41sk2
+FileSize: 39511
+NarHash: sha256:0bspiwfv68ni4icccv12f1cphp5g30b8mbnma6xr6k8dfcgv0fcw
+NarSize: 160280
+References: 
+Deriver: bhlyskyismhcx0bvyciiqjabj24s9rnl-cargo-package-iroh-mdns-address-lookup-0.6.1.drv
+Sig: korri-cache-ci-1:yW4uwwCPyw4KMRYHHaZU7k7ocLj05/sTHA/NvYldmJ2/V4K29HVXruYwjzCU4L3Z9Z4s0mRN6Ly4WGkLAr1sDg==

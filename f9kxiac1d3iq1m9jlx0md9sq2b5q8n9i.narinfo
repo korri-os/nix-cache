@@ -1,0 +1,10 @@
+StorePath: /nix/store/f9kxiac1d3iq1m9jlx0md9sq2b5q8n9i-cargo-package-atomic-polyfill-1.0.3
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/05fvw8dwbcs0cl5mlj6b33fr3mzzgla9bhmjc22zga6skzm735cy.nar.zst
+Compression: zstd
+FileHash: sha256:05fvw8dwbcs0cl5mlj6b33fr3mzzgla9bhmjc22zga6skzm735cy
+FileSize: 12309
+NarHash: sha256:0sa5hygia0nbdvyxcxg8qsrz0ky7pqky80gsclz45dh34439m8dn
+NarSize: 43240
+References: 
+Deriver: pyvpxsiklzvq5p3c4xsm13pq03iwmrc3-cargo-package-atomic-polyfill-1.0.3.drv
+Sig: korri-cache-ci-1:omaHcOsGcpldJ2jaQ8UOoY/oMbI7bTqFiOPYa7bjdWFxB4eJVXx+/k+BoM9ZByUDz3ZCCeSFmUjWBEhcaH8iDw==

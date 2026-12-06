@@ -1,0 +1,10 @@
+StorePath: /nix/store/sk8nw8j1sfdahhav16m3ca29d6nqa3b0-cargo-package-hickory-proto-0.26.3
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0w0khbyd32zj132fiyscj825cibzj8wspsizvj8ggk5mzbnjrhv3.nar.zst
+Compression: zstd
+FileHash: sha256:0w0khbyd32zj132fiyscj825cibzj8wspsizvj8ggk5mzbnjrhv3
+FileSize: 296019
+NarHash: sha256:13hgz8vy6p1921bhwqiwl4dwqhrgfysk6fglznlwqya4haanm800
+NarSize: 1441456
+References: 
+Deriver: vj8r7f5kdj5m49z0clx561rr9wzyk12f-cargo-package-hickory-proto-0.26.3.drv
+Sig: korri-cache-ci-1:0+69KvNlrX/QwuuxwFOiGchg0FQBmAG8YABhSzhP/TJdm7kT6bYvau/jt1qO1MT6aU8hmx8UYCqrYQhAJQNoBw==

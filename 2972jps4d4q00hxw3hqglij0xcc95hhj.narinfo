@@ -1,0 +1,10 @@
+StorePath: /nix/store/2972jps4d4q00hxw3hqglij0xcc95hhj-cargo-package-fiat-crypto-0.2.9
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1fpxhm01nz2lzqjwdnwb3r8c2lz500ckhy58liz9jw4xzdqqn0q9.nar.zst
+Compression: zstd
+FileHash: sha256:1fpxhm01nz2lzqjwdnwb3r8c2lz500ckhy58liz9jw4xzdqqn0q9
+FileSize: 306052
+NarHash: sha256:0k5l7apzfk6nx922idq91g5zxb6p1y7rv64grw1d1izja00jgmfs
+NarSize: 3713544
+References: 
+Deriver: m07lksi1jbd8f3yhasc9570kpyyjnfjm-cargo-package-fiat-crypto-0.2.9.drv
+Sig: korri-cache-ci-1:elOzU/0zllah7EA0y+qQ7VeadkOrCdZ5pXajdPgRY4u3FcVmX+6rLMuYWFQiz+d8zvtvaq481y736AKWoNGQCg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/g4bmqbhzbnm4zspv5v139vkmx2sknxij-cargo-package-proc-macro-error-0.4.12
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/041m5r33hc8pmhdrzi6kx3bcbw42llj4k9picm5gf4vprm0ajzwq.nar.zst
+Compression: zstd
+FileHash: sha256:041m5r33hc8pmhdrzi6kx3bcbw42llj4k9picm5gf4vprm0ajzwq
+FileSize: 22732
+NarHash: sha256:1n14x8zjah8qyd8lhp8lswwhdl2jg3arckaj68kc0gv80l93hnnq
+NarSize: 82944
+References: 
+Deriver: wnxpkdd49p8c25qmdgr710p6q9gph91s-cargo-package-proc-macro-error-0.4.12.drv
+Sig: korri-cache-ci-1:sGNSAAaRC+nomdlhM0jLupTdMBwCeKoPW5mgLwc7HqSZ6RooxkXzloRjWnCbTUfe93S3tL1uXYp/gihhYgwNBg==

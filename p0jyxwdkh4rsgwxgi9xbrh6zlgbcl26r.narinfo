@@ -1,0 +1,10 @@
+StorePath: /nix/store/p0jyxwdkh4rsgwxgi9xbrh6zlgbcl26r-cargo-package-genawaiter-0.99.1
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/008wcq9j0djymszddayc8vnan226ij9rwx34z2v31ij8dn12mw5r.nar.zst
+Compression: zstd
+FileHash: sha256:008wcq9j0djymszddayc8vnan226ij9rwx34z2v31ij8dn12mw5r
+FileSize: 19195
+NarHash: sha256:1jhs99j6ngarr9g5wzpx8ab7d373w55306hgzmyipxdc4d547szv
+NarSize: 103120
+References: 
+Deriver: 9czh960xr09dgwk7s6kcm91snff2wbws-cargo-package-genawaiter-0.99.1.drv
+Sig: korri-cache-ci-1:6c6uh8fzyrouetGRl4EmRiGmhacT16Lpc8z6KADEaoek2uBC8BFHfRv0Et3NvCNLruzQWZST2mF+w48rhuBvAg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/h97fhbva9bmb5c88affvv1vlf0qn1x9w-cargo-package-curve25519-dalek-4.1.3
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/09dfbihzcl02dzsd4n2gscwcw57gxwym5p3p6zmggpvxalqsyj7b.nar.zst
+Compression: zstd
+FileHash: sha256:09dfbihzcl02dzsd4n2gscwcw57gxwym5p3p6zmggpvxalqsyj7b
+FileSize: 302758
+NarHash: sha256:165y2vygj0vfqr40ykicmjbj6dbm1ys1vbnk3xc85bm9wax0w3vc
+NarSize: 1305080
+References: 
+Deriver: 8cmgd5rzh9ygskz1rr3fhxmn47j5fhbv-cargo-package-curve25519-dalek-4.1.3.drv
+Sig: korri-cache-ci-1:KfXcyPSiw83na8J6qh3fJgvRQmzzIyddAu6NzY/pn9xJxGMtX4m1FP2YkqgLaxPlrYYsimXoixbtUAtcKeUcAw==

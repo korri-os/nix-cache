@@ -1,0 +1,10 @@
+StorePath: /nix/store/3yf0yl0x3dlaf6rqhmi0assapssijw0h-unit-korri-fan-control.service
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/0mrj05qfxw0wwybwzg94bbgjn6b3gqx8p9mr9b8smlcnnfidv9v0.nar.zst
+Compression: zstd
+FileHash: sha256:0mrj05qfxw0wwybwzg94bbgjn6b3gqx8p9mr9b8smlcnnfidv9v0
+FileSize: 892
+NarHash: sha256:01hr9d5s6zx8mkz5az07hna59ns5kx8rca03b8f1mlj8gz7zx7v6
+NarSize: 1776
+References: 1nwgsy4c5862g44s9lkf50643p3nbwm5-gnused-4.10 3b3k72bbr01bgff7bdkiz6r05gmlx5s9-gnugrep-3.12 5aawr2mrq6a1plakwv0b4b6qzkqzardc-korri-fan-control-restore fg450w11f0spfbyq3ikcpixng05av8gd-glibc-locales-2.42-84 i8an849ir6g3f4n2wrsm88s2qgrzjayq-tzdata-2026c nnn9w8gnaa3aqxhffzc7pdidi8r1mxfw-korri-fan-control-loop p7xdvcvl4aw7m229qzlq601aq0w0nb9n-coreutils-9.11 x0iv5hlpqfrpykdckbj8jdxy78clbjpz-systemd-261.2 xqx65i7cwacw7rsnj3dlbqas27mwvpn2-findutils-4.11.0
+Deriver: 9b5wsy8qp3c7hchz9yj7z4k9mbw5as34-unit-korri-fan-control.service.drv
+Sig: korri-cache-ci-1:+3NMwMp/P9GvtIPqD9pCsL2qTYMPgRHAk9Vpmkhx1AGoHIXuFfscPpk6/eRbET3iGmB1V8yx7QMEi2zNixjNCw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/fnz1ii1hvsgdvy9hwm3ppm6k4bf5xz5y-cargo-package-range-collections-0.4.6
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1sxgqaaxg4s3ycijnmnayknfrkaf47r8xcxhfznxxp5nr81r16sn.nar.zst
+Compression: zstd
+FileHash: sha256:1sxgqaaxg4s3ycijnmnayknfrkaf47r8xcxhfznxxp5nr81r16sn
+FileSize: 30419
+NarHash: sha256:0hcam5f37r0j90kn01w8risbhm7h2mv4ijc1l8g1vp79a5wfvcpn
+NarSize: 119944
+References: 
+Deriver: hkb23mny2lpdp2j2pnn9qmbk4qqlbmyb-cargo-package-range-collections-0.4.6.drv
+Sig: korri-cache-ci-1:hOqk66p7EUsP1ZZGzEy7rYnUcX33qnhEFZaXoaKFKKFy1GtM7QWsfyCr05xDl9WMwrbp8QvmPQtEkUAiAtrKCA==

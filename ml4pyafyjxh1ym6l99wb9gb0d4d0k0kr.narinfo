@@ -1,0 +1,10 @@
+StorePath: /nix/store/ml4pyafyjxh1ym6l99wb9gb0d4d0k0kr-cargo-package-smol_str-0.1.24
+URL: https://github.com/korri-os/nix-cache/releases/download/batch-2026-12-06-4521/1lf23z5b8m7nkw84wdhggxhyw2wxai9nv5s5d2zcjxswiyd4bdrn.nar.zst
+Compression: zstd
+FileHash: sha256:1lf23z5b8m7nkw84wdhggxhyw2wxai9nv5s5d2zcjxswiyd4bdrn
+FileSize: 14248
+NarHash: sha256:1q9nisl3ayb0hid4dqfv1swrzizmsv9bmrwky9fyqflbb81p1r6d
+NarSize: 46528
+References: 
+Deriver: phg3qilqdcpbawapcsrz6da7p7l9has6-cargo-package-smol_str-0.1.24.drv
+Sig: korri-cache-ci-1:4H8uowQQWl41Rhox9tNHkT13A9Yc4/17p28MiLZH5sWB9pVIQUS/VfxKL+cwLBGKDy2zHpFDBS4x7f9qmYmsCw==
